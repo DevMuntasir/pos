@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Prescriptoo Pharmacy ERP – How to run the trial</title>
+<style>
+  @page {
+    size: A4;
+    margin: 18mm 17mm 20mm 17mm;
+    @bottom-left { content: "Prescriptoo Pharmacy ERP · How to run the trial"; font: 8pt "DejaVu Sans", sans-serif; color: #8a94a6; }
+    @bottom-right { content: "Page " counter(page) " of " counter(pages); font: 8pt "DejaVu Sans", sans-serif; color: #8a94a6; }
+  }
+  @page :first { @bottom-left { content: none; } @bottom-right { content: none; } }
+
+  :root { --teal: #05a585; --teal-soft: #e6f6f2; --navy: #0b2f63; --ink: #1d2433; --muted: #5b6577; --line: #dde3ea; --warn: #b54708; --warn-soft: #fff4e5; }
+  * { box-sizing: border-box; }
+  html { font-family: "DejaVu Sans", "Noto Sans", Arial, sans-serif; font-size: 9.6pt; line-height: 1.5; color: var(--ink); }
+  body { margin: 0; }
+  h1, h2, h3 { color: var(--navy); line-height: 1.25; }
+  h2 { font-size: 15pt; margin: 0 0 8pt; padding-bottom: 4pt; border-bottom: 2px solid var(--teal); break-after: avoid; }
+  h3 { font-size: 11pt; margin: 14pt 0 4pt; break-after: avoid; }
+  p { margin: 0 0 7pt; }
+  ul, ol { margin: 0 0 8pt; padding-left: 16pt; }
+  li { margin-bottom: 3pt; }
+  section { break-before: page; }
+  section.flow { break-before: auto; margin-top: 18pt; }
+  code { font-family: "DejaVu Sans Mono", monospace; font-size: 8.4pt; background: #f2f4f7; padding: 0.5pt 3pt; border-radius: 3px; }
+  pre { font-family: "DejaVu Sans Mono", monospace; font-size: 8.2pt; line-height: 1.45; background: #0f1b2d; color: #e6edf5; padding: 8pt 10pt; border-radius: 6px; margin: 4pt 0 9pt; white-space: pre-wrap; word-break: break-all; break-inside: avoid; }
+  pre .c { color: #8fb3c9; }
+  table { width: 100%; border-collapse: collapse; margin: 4pt 0 10pt; break-inside: avoid; font-size: 8.8pt; }
+  th { text-align: left; background: var(--teal-soft); color: var(--navy); font-weight: bold; }
+  th, td { padding: 4pt 6pt; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .note, .warn { padding: 7pt 10pt; border-radius: 6px; margin: 6pt 0 10pt; break-inside: avoid; }
+  .note { background: var(--teal-soft); border-left: 4px solid var(--teal); }
+  .warn { background: var(--warn-soft); border-left: 4px solid var(--warn); }
+  .note b:first-child, .warn b:first-child { color: var(--navy); }
+  .steps { counter-reset: step; list-style: none; padding-left: 0; }
+  .steps > li { counter-increment: step; position: relative; padding-left: 24pt; margin-bottom: 8pt; }
+  .steps > li::before { content: counter(step); position: absolute; left: 0; top: 0; width: 16pt; height: 16pt; border-radius: 50%; background: var(--teal); color: #fff; font-weight: bold; font-size: 8.5pt; text-align: center; line-height: 16pt; }
+  .muted { color: var(--muted); }
+
+  /* cover */
+  .cover { height: 255mm; display: flex; flex-direction: column; }
+  .cover .logo { width: 70mm; margin-top: 12mm; }
+  .cover h1 { font-size: 27pt; margin: 30mm 0 4mm; }
+  .cover .sub { font-size: 12pt; color: var(--muted); margin-bottom: 14mm; max-width: 140mm; }
+  .cover .meta { margin-top: auto; border-top: 2px solid var(--teal); padding-top: 6mm; color: var(--muted); font-size: 9pt; }
+  .cover .meta table { font-size: 9pt; }
+  .cover .meta td { border: none; padding: 1.5pt 0; }
+  .cover .meta td:first-child { width: 38mm; color: var(--navy); font-weight: bold; }
+  .toc { margin-top: 2mm; }
+  .toc li { margin-bottom: 2pt; }
+
+  .diagram { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6pt; margin: 6pt 0 10pt; break-inside: avoid; }
+  .box { border: 1px solid var(--line); border-radius: 6px; padding: 6pt 8pt; background: #fbfcfd; }
+  .box b { color: var(--navy); display: block; margin-bottom: 2pt; }
+  .box.wide { grid-column: 1 / -1; background: var(--teal-soft); border-color: #b8e6da; }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <img class="logo" src="../../pharmacy_bd/pharmacy_bd/public/images/prescriptoo-logo.png" alt="Prescriptoo">
+  <h1>How to run the<br>Pharmacy ERP trial</h1>
+  <div class="sub">A step-by-step guide to setting up, starting, using and looking after the local trial of Prescriptoo Pharmacy ERP, which is built on ERPNext and POS Awesome.</div>
+  <ol class="toc">
+    <li>What you are running</li>
+    <li>Before you start</li>
+    <li>First-time setup</li>
+    <li>Starting and stopping every day</li>
+    <li>Logging in</li>
+    <li>Making a test sale</li>
+    <li>After changing code</li>
+    <li>Backups and starting over</li>
+    <li>Troubleshooting</li>
+  </ol>
+  <div class="meta">
+    <table>
+      <tr><td>Version</td><td>Trial, 20 December 2026</td></tr>
+      <tr><td>Stack</td><td>Frappe and ERPNext v16, POS Awesome 15.37.0, MariaDB 11.8, Redis, Docker</td></tr>
+      <tr><td>Folder</td><td><code>erpnext-pos-system/</code></td></tr>
+      <tr><td>For</td><td>Developers and testers. This is a local trial, <b>not a production setup</b>.</td></tr>
+    </table>
+  </div>
+</div>
+
+<section>
+  <h2>1. What you are running</h2>
+  <p>Everything runs in Docker on your own computer. One container holds the Frappe "bench", which is the web server plus all the apps. MariaDB and Redis run in their own containers. Each pharmacy is a separate <b>site</b> with its own database, which is how the SaaS version will keep pharmacies apart.</p>
+  <div class="diagram">
+    <div class="box wide"><b>Your browser</b>http://&lt;site&gt;.localhost:8000. No <code>/etc/hosts</code> changes needed, because <code>*.localhost</code> always points to your own computer.</div>
+    <div class="box"><b>frappe container</b>Bench: web server, socket.io, background worker, scheduler. Apps: Frappe, ERPNext, POS Awesome, pharmacy_bd.</div>
+    <div class="box"><b>mariadb container</b>One database per site. Data is kept in a Docker volume.</div>
+    <div class="box"><b>redis-cache / redis-queue</b>Cache and background job queue.</div>
+  </div>
+  <h3>Sites</h3>
+  <table>
+    <tr><th>Site</th><th>What it is</th><th>State</th></tr>
+    <tr><td>http://pharmacy-a.localhost:8000</td><td>Test pharmacy A</td><td>Fully configured: 482 medicines with stock, users, POS counter</td></tr>
+    <tr><td>http://pharmacy-b.localhost:8000</td><td>Test pharmacy B</td><td>Company set up only</td></tr>
+    <tr><td>http://central.localhost:8000</td><td>Central catalog and pharmacy registration (future)</td><td>Company set up only</td></tr>
+  </table>
+  <h3>The apps</h3>
+  <table>
+    <tr><th>App</th><th>Role</th></tr>
+    <tr><td>Frappe + ERPNext</td><td>The ERP itself: items, batches, stock, purchases, sales, accounts, reports.</td></tr>
+    <tr><td>POS Awesome</td><td>The counter screen, shown as <b>Prescriptoo POS</b>. Works offline for up to 7 days.</td></tr>
+    <tr><td>pharmacy_bd</td><td>Our own app: pharmacy setup, Prescriptoo branding, the MVP-only menus, and the pharmacy rules.</td></tr>
+  </table>
+
+  <section class="flow">
+  <h2>2. Before you start</h2>
+  <h3>What you need</h3>
+  <table>
+    <tr><th>Item</th><th>Requirement</th></tr>
+    <tr><td>Operating system</td><td>Linux, macOS, or Windows 10/11 with WSL 2</td></tr>
+    <tr><td>Docker</td><td>Docker Engine or Docker Desktop with Compose v2 (the <code>docker compose</code> command)</td></tr>
+    <tr><td>Memory and disk</td><td>At least 8 GB RAM (16 GB is more comfortable) and about 15 GB of free disk</td></tr>
+    <tr><td>Ports</td><td>8000 and 9000 free on your computer</td></tr>
+    <tr><td>Internet</td><td>Needed for the first setup (about 1–2 GB of downloads). Not needed afterwards.</td></tr>
+  </table>
+  <p>Check Docker works:</p>
+<pre>docker --version
+docker compose version</pre>
+  <h3>Folder layout</h3>
+  <p>The project is two git repositories. <code>pharmacy_bd</code> has its own repository because bench installs Frappe apps from their own repo. It must sit <b>next to</b> <code>trial/</code>, because the setup script links it into the bench from there.</p>
+<pre>erpnext-pos-system/          <span class="c"># repository 1: docs + trial</span>
+├── docs/                    <span class="c"># analysis and this guide</span>
+├── trial/
+│   ├── compose.yml          <span class="c"># the Docker services</span>
+│   ├── .env                 <span class="c"># your local passwords (not in git)</span>
+│   ├── scripts/             <span class="c"># setup and configure scripts</span>
+│   ├── data/                <span class="c"># MedEx medicine sample</span>
+│   └── frappe-bench/        <span class="c"># created by setup (not in git)</span>
+└── pharmacy_bd/             <span class="c"># repository 2: our Frappe app</span></pre>
+  </section>
+</section>
+
+<section>
+  <h2>3. First-time setup</h2>
+  <p>You do this once per computer. All commands run from the <code>trial/</code> folder.</p>
+  <ol class="steps">
+    <li><b>Create your <code>.env</code> file.</b> It holds the passwords and POS PINs for your local copy and is never committed. This creates one with random values:
+<pre>cd erpnext-pos-system/trial
+rnd() { openssl rand -base64 24 | tr -dc 'A-Za-z0-9' | head -c 20; }
+cat &gt; .env &lt;&lt;EOF
+DB_ROOT_PASSWORD=trial-root
+ADMIN_PASSWORD=$(rnd)
+CASHIER_EMAIL=cashier@pharmacy-a.test
+CASHIER_PASSWORD=$(rnd)
+CASHIER_PIN=$(shuf -i 100000-999999 -n 1)
+PHARMACIST_EMAIL=pharmacist@pharmacy-a.test
+PHARMACIST_PASSWORD=$(rnd)
+PHARMACIST_PIN=$(shuf -i 100000-999999 -n 1)
+EOF
+chmod 600 .env</pre>
+      If you already have a <code>.env</code>, keep it: the sites were created with its passwords.</li>
+    <li><b>Start the containers.</b>
+<pre>docker compose up -d</pre></li>
+    <li><b>Build the bench and the three sites.</b> This downloads Frappe, ERPNext and POS Awesome, creates the sites and runs each one's setup wizard (company, BDT, Asia/Dhaka, a July–June fiscal year). It takes <b>15–30 minutes</b> the first time.
+<pre>docker compose exec frappe bash scripts/setup-bench.sh</pre>
+      If it stops on a network error, run the same command again. It skips the steps that are already done.</li>
+    <li><b>Configure pharmacy A.</b> This sets up the stock rules, warehouses, payment methods and MRP price list, imports the 482 MedEx medicines with opening stock, and creates the cashier, the pharmacist and the POS counter.
+<pre>docker compose exec frappe bash scripts/configure-pharmacy-a.sh</pre>
+      It is safe to run again. The opening stock is only loaded once.</li>
+    <li><b>Start the server</b> as described in section 4, then open http://pharmacy-a.localhost:8000.</li>
+  </ol>
+  <div class="note"><b>What you get:</b> 482 medicines, each with two batches: one expiring in 75 days and one in 18 months. Prescriptoo branding and the menus trimmed to the MVP are applied automatically.</div>
+</section>
+
+<section>
+  <h2>4. Starting and stopping every day</h2>
+  <h3>Start</h3>
+  <p><b>Option A, in a terminal (recommended while developing).</b> You see the server log live. Stop it with <b>Ctrl+C</b>.</p>
+<pre>cd erpnext-pos-system/trial
+docker compose up -d
+docker compose exec frappe bash -lc 'cd frappe-bench &amp;&amp; bench start'</pre>
+  <p><b>Option B, in the background.</b> The terminal is free, and the log goes to <code>trial/bench-start.log</code>.</p>
+<pre>docker compose up -d
+docker compose exec -d frappe bash -lc 'cd /workspace/trial/frappe-bench &amp;&amp; exec bench start &gt; /workspace/trial/bench-start.log 2&gt;&amp;1'</pre>
+  <p>The server is ready when the sites answer. This usually takes 10–30 seconds:</p>
+<pre>curl -s -o /dev/null -w '%{http_code}\n' http://pharmacy-a.localhost:8000/api/method/ping   <span class="c"># 200 = ready</span></pre>
+  <h3>Check what is running</h3>
+<pre>docker compose ps                                     <span class="c"># all four containers should be "Up"</span>
+docker compose exec frappe pgrep -af 'frappe serve'   <span class="c"># the web server</span></pre>
+  <h3>Stop</h3>
+<pre><span class="c"># Option A: press Ctrl+C in the bench terminal. Option B:</span>
+docker compose exec frappe pkill -f 'honcho start'
+docker compose stop                                    <span class="c"># stops the containers and keeps all data</span></pre>
+  <div class="warn"><b>Never run <code>docker compose down -v</code></b> unless you want to lose everything. <code>-v</code> deletes the database volume, so all sites, medicines and sales are gone. A plain <code>docker compose down</code> (without <code>-v</code>) is safe.</div>
+  <h3>After a reboot</h3>
+  <p>Docker doesn't restart the bench by itself. Run the two "Start" commands again.</p>
+</section>
+
+<section>
+  <h2>5. Logging in</h2>
+  <h3>Users on pharmacy A</h3>
+  <table>
+    <tr><th>User</th><th>Password</th><th>POS PIN</th><th>What they see</th></tr>
+    <tr><td><code>Administrator</code></td><td><code>ADMIN_PASSWORD</code></td><td>none</td><td>The pharmacy apps plus the system tools</td></tr>
+    <tr><td><code>pharmacist@pharmacy-a.test</code></td><td><code>PHARMACIST_PASSWORD</code></td><td><code>PHARMACIST_PIN</code></td><td>Selling, Stock, Buying, Accounts, POS, Printing, Data Import, Users</td></tr>
+    <tr><td><code>cashier@pharmacy-a.test</code></td><td><code>CASHIER_PASSWORD</code></td><td><code>CASHIER_PIN</code></td><td>Prescriptoo POS, Selling and Stock only</td></tr>
+  </table>
+  <p class="muted">The passwords and PINs are the values with those names in <code>trial/.env</code>. The Administrator can log in on all three sites.</p>
+  <h3>Log in without typing a password</h3>
+  <p>bench can print a one-time login link for any user. Open the link it prints in your browser:</p>
+<pre>docker compose exec -e BROWSER=echo frappe bash -lc \
+  'cd frappe-bench &amp;&amp; bench --site pharmacy-a.localhost browse --user cashier@pharmacy-a.test'</pre>
+  <p>Change the site or user as needed, for example <code>--user Administrator</code> or <code>--site pharmacy-b.localhost</code>.</p>
+  <h3>Useful addresses</h3>
+  <table>
+    <tr><th>Page</th><th>Address</th></tr>
+    <tr><td>Login</td><td>http://pharmacy-a.localhost:8000/login</td></tr>
+    <tr><td>Desk (back office)</td><td>http://pharmacy-a.localhost:8000/desk</td></tr>
+    <tr><td>Prescriptoo POS</td><td>http://pharmacy-a.localhost:8000/app/posapp</td></tr>
+    <tr><td>Medicines list</td><td>http://pharmacy-a.localhost:8000/desk/item</td></tr>
+  </table>
+  <div class="note"><b>Tip:</b> use a private window, or a second browser, to be logged in as two users at once, for example the cashier and the pharmacist.</div>
+</section>
+
+<section>
+  <h2>6. Making a test sale</h2>
+  <ol class="steps">
+    <li>Log in as the <b>cashier</b> and open <b>Prescriptoo POS</b> (http://pharmacy-a.localhost:8000/app/posapp).</li>
+    <li><b>Open a shift.</b> The first time, POS asks for an opening shift. Choose company <i>Pharmacy A</i> and counter <i>Counter 1 - PHA</i>, leave the amounts at 0 and submit.</li>
+    <li><b>Unlock the counter.</b> Choose <i>Cashier</i> and enter <code>CASHIER_PIN</code> from <code>.env</code>. This also lets the counter keep working offline for up to 7 days.</li>
+    <li><b>Find a medicine.</b> Type a name in the search box, for example <code>Amlopin 5</code>, and click it to add it to the cart.</li>
+    <li><b>Check the batch.</b> The cart picks the batch that expires first (FEFO) and charges that batch's MRP. Click the batch label on the line to see every batch with its expiry and price.</li>
+    <li><b>Take payment.</b> Open <i>Pay</i>, choose Cash, bKash, Nagad or Card, and submit. The sale is saved as a Sales Invoice, and stock leaves the <i>Sellable</i> warehouse.</li>
+    <li><b>Check it in the back office.</b> Log in as the pharmacist or Administrator and open <i>Selling → Sales Invoice</i> to see the invoice, its stock movement and its accounting entries.</li>
+  </ol>
+  <div class="warn"><b>Not built yet:</b> the pharmacy rules are still to come, so the trial will sell antibiotics and controlled medicines with no prescription check. The MRP cap, returns to quarantine, the controlled-drug register, Bangla and receipt printing are the next steps.</div>
+</section>
+
+<section>
+  <h2>7. After changing code</h2>
+  <p>The <code>pharmacy_bd</code> folder is linked into the bench, so your edits are picked up without copying. What else you need to do depends on what you changed:</p>
+  <table>
+    <tr><th>You changed…</th><th>Then run</th></tr>
+    <tr><td>Python code in <code>pharmacy_bd</code></td><td>Nothing for web pages: the dev server reloads them. Restart the server for background jobs.</td></tr>
+    <tr><td><code>hooks.py</code></td><td>Restart the server (section 4).</td></tr>
+    <tr><td>CSS, JS or images in <code>public/</code></td><td><code>bench build --app pharmacy_bd</code></td></tr>
+    <tr><td>Custom fields, branding, the MVP menu lists</td><td><code>bench --site &lt;site&gt; migrate</code> (it reapplies all three)</td></tr>
+    <tr><td>Upgraded Frappe or ERPNext</td><td><code>bench --site &lt;site&gt; migrate</code>, then <code>bench --site pharmacy-a.localhost execute pharmacy_bd.branding.make_brand_translations</code></td></tr>
+  </table>
+  <p>Run bench commands inside the container, in the <code>frappe-bench</code> folder:</p>
+<pre>docker compose exec frappe bash -lc 'cd frappe-bench &amp;&amp; bench --site pharmacy-a.localhost migrate'</pre>
+  <p>Or open a shell in the container and run several commands:</p>
+<pre>docker compose exec frappe bash
+cd frappe-bench
+bench --site pharmacy-a.localhost console     <span class="c"># Python shell on the site</span>
+bench --site pharmacy-a.localhost migrate
+bench build --app pharmacy_bd
+exit</pre>
+  <h3>Adding a new site</h3>
+  <ol>
+    <li>Add the site name to <code>extra_hosts</code> in <code>trial/compose.yml</code> (for example <code>pharmacy-c.localhost:127.0.0.1</code>), then run <code>docker compose up -d</code>. Without this, live updates in the browser fail.</li>
+    <li>Create the site with the same steps <code>scripts/setup-bench.sh</code> uses: <code>bench new-site</code>, install the apps, then <code>pharmacy_bd.setup.site.complete_setup</code>.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>8. Backups and starting over</h2>
+  <h3>Back up a site</h3>
+<pre>docker compose exec frappe bash -lc \
+  'cd frappe-bench &amp;&amp; bench --site pharmacy-a.localhost backup --with-files'</pre>
+  <p>The backup is written to <code>trial/frappe-bench/sites/pharmacy-a.localhost/private/backups/</code>: the database (<code>.sql.gz</code>), the site config, and the uploaded files.</p>
+  <h3>Restore a backup</h3>
+<pre>docker compose exec frappe bash -lc 'cd frappe-bench &amp;&amp; bench --site pharmacy-a.localhost restore \
+  /workspace/trial/frappe-bench/sites/pharmacy-a.localhost/private/backups/&lt;file&gt;-database.sql.gz'</pre>
+  <h3>Reset pharmacy A's data</h3>
+  <p>To get a fresh pharmacy A, restore an early backup. Or drop the site and recreate it with <code>setup-bench.sh</code> and <code>configure-pharmacy-a.sh</code>.</p>
+  <h3>Start completely from zero</h3>
+  <div class="warn"><b>This deletes every site and all data.</b> Back up first if you need anything.
+<pre>docker compose down -v          <span class="c"># removes the containers and the database volume</span>
+rm -rf frappe-bench             <span class="c"># removes the bench and the site files</span></pre>
+  Then follow section 3 again from step 2. Keep your <code>.env</code>.</div>
+</section>
+
+<section>
+  <h2>9. Troubleshooting</h2>
+  <table>
+    <tr><th style="width:34%">What you see</th><th>Cause and fix</th></tr>
+    <tr><td>The browser can't connect to <code>localhost:8000</code></td><td>The bench server isn't running, for example after a reboot. Start it (section 4). Check the containers with <code>docker compose ps</code>.</td></tr>
+    <tr><td>"404" or "site not found"</td><td>Use the full site address, such as <code>pharmacy-a.localhost:8000</code>, not <code>localhost:8000</code>.</td></tr>
+    <tr><td>Console error <i>socket.io … Unauthorized: fetch failed</i></td><td>The site name is missing from <code>extra_hosts</code> in <code>compose.yml</code>. Add it and run <code>docker compose up -d</code>.</td></tr>
+    <tr><td>Setup fails with <i>EAI_AGAIN</i>, TLS or timeout errors</td><td>A slow or flaky network. Run <code>setup-bench.sh</code> again: it continues where it stopped. <code>compose.yml</code> already uses public DNS and long download timeouts.</td></tr>
+    <tr><td>Port 8000 or 9000 already in use</td><td>Another program uses the port. Stop it, or change the left-hand port numbers in <code>compose.yml</code>.</td></tr>
+    <tr><td>A command fails with <i>DocumentLockedError</i></td><td>An earlier command crashed and left a lock behind. Wait a few minutes, or delete the newest hash-named <code>.lock</code> file in <code>frappe-bench/sites/&lt;site&gt;/locks/</code>, then run the command again.</td></tr>
+    <tr><td>POS shows old prices or items</td><td>POS keeps an offline copy of the catalog. Reload the page. If that doesn't help, clear the site data in the browser and unlock again.</td></tr>
+    <tr><td>Code changes don't show</td><td>See section 7: restart the server for hooks, <code>bench build</code> for CSS/JS, <code>migrate</code> for fields and settings.</td></tr>
+    <tr><td>Wrong password</td><td>Check <code>trial/.env</code>. To reset one: <code>bench --site pharmacy-a.localhost set-admin-password &lt;new&gt;</code> for the Administrator, or rerun <code>configure-pharmacy-a.sh</code> for the cashier and pharmacist.</td></tr>
+  </table>
+  <h3>Where to look</h3>
+  <table>
+    <tr><th>Log</th><th>Location</th></tr>
+    <tr><td>Server (background start)</td><td><code>trial/bench-start.log</code></td></tr>
+    <tr><td>Web, worker, scheduler</td><td><code>trial/frappe-bench/logs/</code></td></tr>
+    <tr><td>Errors saved by the app</td><td>Desk → search "Error Log" (as Administrator)</td></tr>
+  </table>
+  <div class="note"><b>More detail:</b> <code>trial/README.md</code> covers the configuration, branding and MVP menus. <code>docs/erpnext-pharmacy-pos-analysis.md</code> covers the design and decisions.</div>
+</section>
+
+</body>
+</html>

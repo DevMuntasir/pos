@@ -1,0 +1,10 @@
+/* Prescriptoo branding: replace the ERPNext / Frappe logos wherever the desk renders them
+   (desktop app icons, app switcher, sidebar). The images come from each app's hooks, so CSS is
+   the only way to swap them without editing those apps. */
+img[src*="/assets/erpnext/images/erpnext-logo"],
+img[src*="/assets/frappe/images/frappe-framework-logo"],
+img[src*="/assets/frappe/images/frappe-logo"],
+img[src*="/assets/frappe/images/frappe-comp-logo"] {
+	content: url("/assets/pharmacy_bd/images/prescriptoo-icon.png");
+	object-fit: contain;
+}

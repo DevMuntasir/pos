@@ -1,0 +1,7971 @@
+[
+ {
+  "medex_id": 4231,
+  "brand": "Sedapen",
+  "strength": "5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Diazepam",
+  "manufacturer": "Amico Laboratories Ltd.",
+  "drug_classes": [
+   "Benzodiazepine sedatives",
+   "Centrally acting Skeletal Muscle Relaxants",
+   "Primary anti-epileptic drugs"
+  ],
+  "category": "controlled",
+  "base_uom": "Pcs",
+  "unit_price": 0.69,
+  "strip_size": null,
+  "box_size": 100
+ },
+ {
+  "medex_id": 4220,
+  "brand": "D-Pam",
+  "strength": "5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Diazepam",
+  "manufacturer": "General Pharmaceuticals Ltd.",
+  "drug_classes": [
+   "Benzodiazepine sedatives",
+   "Centrally acting Skeletal Muscle Relaxants",
+   "Primary anti-epileptic drugs"
+  ],
+  "category": "controlled",
+  "base_uom": "Pcs",
+  "unit_price": 0.68,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 4830,
+  "brand": "Clonium",
+  "strength": "0.5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Clonazepam",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Adjunct anti-epileptic drugs",
+   "Benzodiazepine hypnotics"
+  ],
+  "category": "controlled",
+  "base_uom": "Pcs",
+  "unit_price": 9,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 4831,
+  "brand": "Clonium",
+  "strength": "1 mg",
+  "dosage_form": "Tablet",
+  "generic": "Clonazepam",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Adjunct anti-epileptic drugs",
+   "Benzodiazepine hypnotics"
+  ],
+  "category": "controlled",
+  "base_uom": "Pcs",
+  "unit_price": 11,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 216,
+  "brand": "Zolax",
+  "strength": "0.25 mg",
+  "dosage_form": "Tablet",
+  "generic": "Alprazolam",
+  "manufacturer": "Beximco Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Benzodiazepine sedatives"
+  ],
+  "category": "controlled",
+  "base_uom": "Pcs",
+  "unit_price": 1,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 217,
+  "brand": "Zolax",
+  "strength": "0.5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Alprazolam",
+  "manufacturer": "Beximco Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Benzodiazepine sedatives"
+  ],
+  "category": "controlled",
+  "base_uom": "Pcs",
+  "unit_price": 2,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 4192,
+  "brand": "Mizolam",
+  "strength": "7.5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Midazolam",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Benzodiazepine hypnotics",
+   "Benzodiazepine sedatives"
+  ],
+  "category": "controlled",
+  "base_uom": "Pcs",
+  "unit_price": 8.07,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 4173,
+  "brand": "Dormax",
+  "strength": "15 mg/3 ml",
+  "dosage_form": "IM/IV Injection",
+  "generic": "Midazolam",
+  "manufacturer": "Aristopharma Ltd.",
+  "drug_classes": [
+   "Benzodiazepine hypnotics",
+   "Benzodiazepine sedatives"
+  ],
+  "category": "controlled",
+  "base_uom": "Bottle",
+  "unit_price": 150,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "3 ml ampoule"
+ },
+ {
+  "medex_id": 4288,
+  "brand": "Lozicum",
+  "strength": "1 mg",
+  "dosage_form": "Tablet",
+  "generic": "Lorazepam",
+  "manufacturer": "Incepta Pharmaceuticals Ltd.",
+  "drug_classes": [
+   "Benzodiazepine hypnotics",
+   "Benzodiazepine sedatives"
+  ],
+  "category": "controlled",
+  "base_uom": "Pcs",
+  "unit_price": 2,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 1,
+  "brand": "Celofen",
+  "strength": "100 mg",
+  "dosage_form": "Tablet",
+  "generic": "Aceclofenac",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Drugs for Osteoarthritis",
+   "Drugs used for Rheumatoid Arthritis",
+   "Non-steroidal Anti-inflammatory Drugs (NSAIDs)"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 4.01,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 667,
+  "brand": "Cab",
+  "strength": "5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Amlodipine Besilate",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Calcium-channel blockers"
+  ],
+  "category": "otc",
+  "base_uom": "Pcs",
+  "unit_price": 5.02,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 844,
+  "brand": "Tenocab",
+  "strength": "5 mg+25 mg",
+  "dosage_form": "Tablet",
+  "generic": "Amlodipine Besilate + Atenolol",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Combined antihypertensive preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 6.5,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 845,
+  "brand": "Tenocab",
+  "strength": "5 mg+50 mg",
+  "dosage_form": "Tablet",
+  "generic": "Amlodipine Besilate + Atenolol",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Combined antihypertensive preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 8,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 1100,
+  "brand": "Tenoren",
+  "strength": "50 mg",
+  "dosage_form": "Tablet",
+  "generic": "Atenolol",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Beta-adrenoceptor blocking drugs",
+   "Beta-blockers"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 0.77,
+  "strip_size": 20,
+  "box_size": 200
+ },
+ {
+  "medex_id": 1101,
+  "brand": "Tenoren",
+  "strength": "100 mg",
+  "dosage_form": "Tablet",
+  "generic": "Atenolol",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Beta-adrenoceptor blocking drugs",
+   "Beta-blockers"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 1.38,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 1102,
+  "brand": "Tenoren",
+  "strength": "25 mg",
+  "dosage_form": "Tablet",
+  "generic": "Atenolol",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Beta-adrenoceptor blocking drugs",
+   "Beta-blockers"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 0.45,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 1109,
+  "brand": "Tenoren Plus",
+  "strength": "50 mg+25 mg",
+  "dosage_form": "Tablet",
+  "generic": "Atenolol + Chlorthalidone",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Combined antihypertensive preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 3.5,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 1126,
+  "brand": "Atasin",
+  "strength": "40 mg",
+  "dosage_form": "Tablet",
+  "generic": "Atorvastatin Calcium",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Other Anti-anginal & Anti-ischaemic drugs",
+   "Statins"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 28,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 1474,
+  "brand": "Tynium",
+  "strength": "50 mg",
+  "dosage_form": "Tablet",
+  "generic": "Tiemonium Methylsulfate",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Anticholinergics"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 8.5,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 1648,
+  "brand": "Vave",
+  "strength": "10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Domperidone Maleate",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Motility Stimulants",
+   "Motility stimulants/Dopamine antagonist",
+   "Prokinetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 4,
+  "strip_size": 10,
+  "box_size": 150
+ },
+ {
+  "medex_id": 2022,
+  "brand": "Esomep",
+  "strength": "20 mg",
+  "dosage_form": "Tablet (Enteric Coated)",
+  "generic": "Esomeprazole",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 5.02,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 2023,
+  "brand": "Esomep",
+  "strength": "40 mg",
+  "dosage_form": "Tablet (Enteric Coated)",
+  "generic": "Esomeprazole",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 8.02,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 2175,
+  "brand": "Pantex",
+  "strength": "40 mg",
+  "dosage_form": "Tablet (Enteric Coated)",
+  "generic": "Pantoprazole Sodium",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 8,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 2258,
+  "brand": "Paricel",
+  "strength": "20 mg",
+  "dosage_form": "Tablet (Enteric Coated)",
+  "generic": "Rabeprazole Sodium",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 7,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 2259,
+  "brand": "Paricel",
+  "strength": "10 mg",
+  "dosage_form": "Tablet (Enteric Coated)",
+  "generic": "Rabeprazole Sodium",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 3.51,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 2296,
+  "brand": "Diar",
+  "strength": "500 mg",
+  "dosage_form": "Tablet",
+  "generic": "Nitazoxanide",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Anti-diarrhoeal antiprotozoal"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 10.07,
+  "strip_size": 10,
+  "box_size": 10
+ },
+ {
+  "medex_id": 2465,
+  "brand": "Indever",
+  "strength": "10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Propranolol Hydrochloride",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Beta-adrenoceptor blocking drugs",
+   "Beta-blockers"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 0.51,
+  "strip_size": 20,
+  "box_size": 200
+ },
+ {
+  "medex_id": 2466,
+  "brand": "Indever",
+  "strength": "40 mg",
+  "dosage_form": "Tablet",
+  "generic": "Propranolol Hydrochloride",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Beta-adrenoceptor blocking drugs",
+   "Beta-blockers"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 1.5,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 2503,
+  "brand": "Probis",
+  "strength": "2.5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Bisoprolol Fumarate",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Anti adrenergic agent (Beta blockers)",
+   "Beta-adrenoceptor blocking drugs",
+   "Beta-blockers"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 6.02,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 2504,
+  "brand": "Probis",
+  "strength": "5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Bisoprolol Fumarate",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Anti adrenergic agent (Beta blockers)",
+   "Beta-adrenoceptor blocking drugs",
+   "Beta-blockers"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 10.03,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 2582,
+  "brand": "Bipinor",
+  "strength": "2.5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Nebivolol Hydrochloride",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Beta-adrenoceptor blocking drugs",
+   "Beta-blockers"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 7,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 2583,
+  "brand": "Bipinor",
+  "strength": "5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Nebivolol Hydrochloride",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Beta-adrenoceptor blocking drugs",
+   "Beta-blockers"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 12,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 2776,
+  "brand": "Abetis",
+  "strength": "10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Olmesartan Medoxomil",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Angiotensin-ll receptor blocker"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 7,
+  "strip_size": 14,
+  "box_size": 70
+ },
+ {
+  "medex_id": 2777,
+  "brand": "Abetis",
+  "strength": "20 mg",
+  "dosage_form": "Tablet",
+  "generic": "Olmesartan Medoxomil",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Angiotensin-ll receptor blocker"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 11,
+  "strip_size": 14,
+  "box_size": 70
+ },
+ {
+  "medex_id": 2778,
+  "brand": "Abetis",
+  "strength": "40 mg",
+  "dosage_form": "Tablet",
+  "generic": "Olmesartan Medoxomil",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Angiotensin-ll receptor blocker"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 18,
+  "strip_size": 14,
+  "box_size": 70
+ },
+ {
+  "medex_id": 2833,
+  "brand": "Conart",
+  "strength": "1 mg",
+  "dosage_form": "Tablet",
+  "generic": "Bumetanide",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Loop diuretics"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 5.02,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 2914,
+  "brand": "Probis Plus",
+  "strength": "2.5 mg+6.25 mg",
+  "dosage_form": "Tablet",
+  "generic": "Bisoprolol Fumarate + Hydrochlorothiazide",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Combined antihypertensive preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 6.02,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 2915,
+  "brand": "Probis Plus",
+  "strength": "5 mg+6.25 mg",
+  "dosage_form": "Tablet",
+  "generic": "Bisoprolol Fumarate + Hydrochlorothiazide",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Combined antihypertensive preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 10.03,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 2981,
+  "brand": "Abetis Plus",
+  "strength": "20 mg+12.5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Olmesartan Medoxomil + Hydrochlorothiazide",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Combined antihypertensive preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 11,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 3075,
+  "brand": "Abecab",
+  "strength": "5 mg+20 mg",
+  "dosage_form": "Tablet",
+  "generic": "Amlodipine Besilate + Olmesartan Medoxomil",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Combined antihypertensive preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 13,
+  "strip_size": 14,
+  "box_size": 70
+ },
+ {
+  "medex_id": 3076,
+  "brand": "Abecab",
+  "strength": "5 mg+40 mg",
+  "dosage_form": "Tablet",
+  "generic": "Amlodipine Besilate + Olmesartan Medoxomil",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Combined antihypertensive preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 20,
+  "strip_size": 7,
+  "box_size": 70
+ },
+ {
+  "medex_id": 3232,
+  "brand": "Clorel",
+  "strength": "75 mg",
+  "dosage_form": "Tablet",
+  "generic": "Clopidogrel Bisulphate",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Anti-platelet drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 12.04,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 3279,
+  "brand": "Clorel-A",
+  "strength": "75 mg+75 mg",
+  "dosage_form": "Tablet",
+  "generic": "Clopidogrel + Aspirin",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Anti-platelet drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 12.04,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 3371,
+  "brand": "Atasin",
+  "strength": "10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Atorvastatin Calcium",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Other Anti-anginal & Anti-ischaemic drugs",
+   "Statins"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 12,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 3373,
+  "brand": "Atasin",
+  "strength": "20 mg",
+  "dosage_form": "Tablet",
+  "generic": "Atorvastatin Calcium",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Other Anti-anginal & Anti-ischaemic drugs",
+   "Statins"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 20,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 3393,
+  "brand": "Rosetor",
+  "strength": "5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Rosuvastatin Calcium",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Other Anti-anginal & Anti-ischaemic drugs",
+   "Statins"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 12,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 3394,
+  "brand": "Rosetor",
+  "strength": "10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Rosuvastatin Calcium",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Other Anti-anginal & Anti-ischaemic drugs",
+   "Statins"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 24,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 3452,
+  "brand": "Brodil",
+  "strength": "2 mg",
+  "dosage_form": "Tablet",
+  "generic": "Salbutamol",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Short-acting selective & β2-adrenoceptor stimulants"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 0.26,
+  "strip_size": 20,
+  "box_size": 500
+ },
+ {
+  "medex_id": 3453,
+  "brand": "Brodil",
+  "strength": "4 mg",
+  "dosage_form": "Tablet",
+  "generic": "Salbutamol",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Short-acting selective & β2-adrenoceptor stimulants"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 0.46,
+  "strip_size": 20,
+  "box_size": 500
+ },
+ {
+  "medex_id": 3554,
+  "brand": "Brodil Levo",
+  "strength": "1 mg",
+  "dosage_form": "Tablet",
+  "generic": "Levosalbutamol",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Short-acting selective & β2-adrenoceptor stimulants"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 1.1,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 3555,
+  "brand": "Brodil Levo",
+  "strength": "2 mg",
+  "dosage_form": "Tablet",
+  "generic": "Levosalbutamol",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Short-acting selective & β2-adrenoceptor stimulants"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 1.91,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 3736,
+  "brand": "Prosma",
+  "strength": "1 mg",
+  "dosage_form": "Tablet",
+  "generic": "Ketotifen Fumarate",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Cromoglycate & related drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 4,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 3848,
+  "brand": "Reversair",
+  "strength": "10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Montelukast Sodium",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Leukotriene receptor antagonists"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 17.5,
+  "strip_size": 14,
+  "box_size": 42
+ },
+ {
+  "medex_id": 3972,
+  "brand": "Kofnix SR",
+  "strength": "50 mg",
+  "dosage_form": "Tablet (Sustained Release)",
+  "generic": "Butamirate Citrate",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Cough suppressant"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 10.03,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 4320,
+  "brand": "Adelax",
+  "strength": "0.5 mg+10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Flupentixol + Melitracen",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Combined anxiolytics & anti-depressant drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 5.3,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 4399,
+  "brand": "Xytrex",
+  "strength": "5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Olanzapine",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Atypical neuroleptic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 2.52,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 4400,
+  "brand": "Xytrex",
+  "strength": "10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Olanzapine",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Atypical neuroleptic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 4.53,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 4410,
+  "brand": "Qmax",
+  "strength": "25 mg",
+  "dosage_form": "Tablet",
+  "generic": "Quetiapine Fumarate",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Atypical neuroleptic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 3.01,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 4411,
+  "brand": "Qmax",
+  "strength": "100 mg",
+  "dosage_form": "Tablet",
+  "generic": "Quetiapine Fumarate",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Atypical neuroleptic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 10.03,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 4484,
+  "brand": "Citalam",
+  "strength": "5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Escitalopram Oxalate",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "SSRIs & related anti-depressant drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 7,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 4485,
+  "brand": "Citalam",
+  "strength": "10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Escitalopram Oxalate",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "SSRIs & related anti-depressant drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 13,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 4519,
+  "brand": "Parotin",
+  "strength": "10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Paroxetine Hydrochloride",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "SSRIs & related anti-depressant drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 6.04,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 4520,
+  "brand": "Parotin",
+  "strength": "20 mg",
+  "dosage_form": "Tablet",
+  "generic": "Paroxetine Hydrochloride",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "SSRIs & related anti-depressant drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 10.07,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 4524,
+  "brand": "Chear",
+  "strength": "25 mg",
+  "dosage_form": "Tablet",
+  "generic": "Sertraline Hydrochloride",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "SSRIs & related anti-depressant drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 3.5,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 4525,
+  "brand": "Chear",
+  "strength": "50 mg",
+  "dosage_form": "Tablet",
+  "generic": "Sertraline Hydrochloride",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "SSRIs & related anti-depressant drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 7,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 4526,
+  "brand": "Chear",
+  "strength": "100 mg",
+  "dosage_form": "Tablet",
+  "generic": "Sertraline Hydrochloride",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "SSRIs & related anti-depressant drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 10.07,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 4568,
+  "brand": "Rapine",
+  "strength": "15 mg",
+  "dosage_form": "Tablet",
+  "generic": "Mirtazapine",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Atypical anti-depressant drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 8,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 4570,
+  "brand": "Rapine",
+  "strength": "7.5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Mirtazapine",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Atypical anti-depressant drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 6,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 4622,
+  "brand": "Artigo",
+  "strength": "20 mg+40 mg",
+  "dosage_form": "Tablet",
+  "generic": "Cinnarizine + Dimenhydrinate",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Anti vertigo drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 2.01,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 4753,
+  "brand": "Osetron",
+  "strength": "8 mg",
+  "dosage_form": "Tablet",
+  "generic": "Ondansetron",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Anti-emetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 10.07,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 4832,
+  "brand": "Clonium",
+  "strength": "2 mg",
+  "dosage_form": "Tablet",
+  "generic": "Clonazepam",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Adjunct anti-epileptic drugs",
+   "Benzodiazepine hypnotics"
+  ],
+  "category": "controlled",
+  "base_uom": "Pcs",
+  "unit_price": 14,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 4923,
+  "brand": "Lamitrin",
+  "strength": "25 mg",
+  "dosage_form": "Tablet",
+  "generic": "Lamotrigine",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Primary anti-epileptic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 11.5,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 4924,
+  "brand": "Lamitrin",
+  "strength": "50 mg",
+  "dosage_form": "Tablet",
+  "generic": "Lamotrigine",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Primary anti-epileptic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 20,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 4929,
+  "brand": "Citazar",
+  "strength": "250 mg",
+  "dosage_form": "Tablet",
+  "generic": "Levetiracetam",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Adjunct anti-epileptic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 15.11,
+  "strip_size": 10,
+  "box_size": 20
+ },
+ {
+  "medex_id": 4930,
+  "brand": "Citazar",
+  "strength": "500 mg",
+  "dosage_form": "Tablet",
+  "generic": "Levetiracetam",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Adjunct anti-epileptic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 30,
+  "strip_size": 5,
+  "box_size": 10
+ },
+ {
+  "medex_id": 5115,
+  "brand": "Parixol",
+  "strength": "88 mcg",
+  "dosage_form": "Tablet",
+  "generic": "Pramipexole",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Antiparkinson drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 3.01,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 5116,
+  "brand": "Parixol",
+  "strength": "180 mcg",
+  "dosage_form": "Tablet",
+  "generic": "Pramipexole",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Antiparkinson drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 6.04,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 5127,
+  "brand": "Tridopa",
+  "strength": "50 mg+12.5 mg +200 mg",
+  "dosage_form": "Tablet",
+  "generic": "Levodopa + Carbidopa + Entacapone",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Antiparkinson drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 15.05,
+  "strip_size": 4,
+  "box_size": 20
+ },
+ {
+  "medex_id": 5128,
+  "brand": "Tridopa",
+  "strength": "100 mg+25 mg+200 mg",
+  "dosage_form": "Tablet",
+  "generic": "Levodopa + Carbidopa + Entacapone",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Antiparkinson drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 25.08,
+  "strip_size": 4,
+  "box_size": 20
+ },
+ {
+  "medex_id": 5129,
+  "brand": "Tridopa",
+  "strength": "150 mg+37.5 mg+200 mg",
+  "dosage_form": "Tablet",
+  "generic": "Levodopa + Carbidopa + Entacapone",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Antiparkinson drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 30.09,
+  "strip_size": 4,
+  "box_size": 20
+ },
+ {
+  "medex_id": 5130,
+  "brand": "Tridopa",
+  "strength": "200 mg+50 mg+200 mg",
+  "dosage_form": "Tablet",
+  "generic": "Levodopa + Carbidopa + Entacapone",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Antiparkinson drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 40.12,
+  "strip_size": 4,
+  "box_size": 20
+ },
+ {
+  "medex_id": 5144,
+  "brand": "Tricalm",
+  "strength": "2 mg",
+  "dosage_form": "Tablet",
+  "generic": "Trihexyphenidyl Hydrochloride",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Antiparkinson drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 5,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 5145,
+  "brand": "Tricalm",
+  "strength": "5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Trihexyphenidyl Hydrochloride",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Antiparkinson drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 10,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 5151,
+  "brand": "Memopil",
+  "strength": "800 mg",
+  "dosage_form": "Tablet",
+  "generic": "Piracetam",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Adjunct anti-epileptic drugs",
+   "Drugs used in tremor, tics & related disorder"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 6.04,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 5252,
+  "brand": "Lozide",
+  "strength": "80 mg",
+  "dosage_form": "Tablet",
+  "generic": "Gliclazide",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Sulfonylureas"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 8,
+  "strip_size": 10,
+  "box_size": 60
+ },
+ {
+  "medex_id": 5300,
+  "brand": "Glimirid",
+  "strength": "1 mg",
+  "dosage_form": "Tablet",
+  "generic": "Glimepiride",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Sulfonylureas"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 6,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 5301,
+  "brand": "Glimirid",
+  "strength": "2 mg",
+  "dosage_form": "Tablet",
+  "generic": "Glimepiride",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Sulfonylureas"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 12,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 5302,
+  "brand": "Glimirid",
+  "strength": "3 mg",
+  "dosage_form": "Tablet",
+  "generic": "Glimepiride",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Sulfonylureas"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 12,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 5303,
+  "brand": "Glimirid",
+  "strength": "4 mg",
+  "dosage_form": "Tablet",
+  "generic": "Glimepiride",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Sulfonylureas"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 15,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 5436,
+  "brand": "Metform",
+  "strength": "500 mg",
+  "dosage_form": "Tablet",
+  "generic": "Metformin Hydrochloride",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Biguanides"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 4.5,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 5437,
+  "brand": "Metform",
+  "strength": "850 mg",
+  "dosage_form": "Tablet",
+  "generic": "Metformin Hydrochloride",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Biguanides"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 6,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 5438,
+  "brand": "Metform ER",
+  "strength": "500 mg",
+  "dosage_form": "Tablet (Extended Release)",
+  "generic": "Metformin Hydrochloride",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Biguanides"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 6,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 5477,
+  "brand": "Diaset",
+  "strength": "25 mg",
+  "dosage_form": "Tablet",
+  "generic": "Miglitol",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Alpha-Glucosidase inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 10.07,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 5478,
+  "brand": "Diaset",
+  "strength": "50 mg",
+  "dosage_form": "Tablet",
+  "generic": "Miglitol",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Alpha-Glucosidase inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 15.11,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 5482,
+  "brand": "Glitin",
+  "strength": "5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Linagliptin",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Dipeptidyl Peptidase-4 (DPP-4) inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 25,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 5524,
+  "brand": "Sitap",
+  "strength": "50 mg",
+  "dosage_form": "Tablet",
+  "generic": "Sitagliptin",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Dipeptidyl Peptidase-4 (DPP-4) inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 18,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 5525,
+  "brand": "Sitap",
+  "strength": "100 mg",
+  "dosage_form": "Tablet",
+  "generic": "Sitagliptin",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Dipeptidyl Peptidase-4 (DPP-4) inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 28.08,
+  "strip_size": 10,
+  "box_size": 10
+ },
+ {
+  "medex_id": 5700,
+  "brand": "Sitomet",
+  "strength": "50 mg+1000 mg",
+  "dosage_form": "Tablet",
+  "generic": "Sitagliptin + Metformin Hydrochloride",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Combination Oral hypoglycemic preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 22,
+  "strip_size": 10,
+  "box_size": 10
+ },
+ {
+  "medex_id": 5701,
+  "brand": "Sitomet",
+  "strength": "50 mg+500 mg",
+  "dosage_form": "Tablet",
+  "generic": "Sitagliptin + Metformin Hydrochloride",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Combination Oral hypoglycemic preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 20,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 5838,
+  "brand": "Solone",
+  "strength": "10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Prednisolone",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Glucocorticoids"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 3.23,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 5840,
+  "brand": "Solone",
+  "strength": "5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Prednisolone",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Glucocorticoids"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 1.72,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 5918,
+  "brand": "Menogia",
+  "strength": "5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Norethisterone Acetate",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Drugs for menopausal symptoms: Hormone replacement therapy",
+   "Female Sex hormones",
+   "Oral Contraceptive preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 6.84,
+  "strip_size": 15,
+  "box_size": 60
+ },
+ {
+  "medex_id": 5996,
+  "brand": "Adegra",
+  "strength": "50 mg",
+  "dosage_form": "Tablet",
+  "generic": "Sildenafil Citrate",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Drugs for Erectile Dysfunction"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 30.09,
+  "strip_size": 4,
+  "box_size": 4
+ },
+ {
+  "medex_id": 5997,
+  "brand": "Adegra",
+  "strength": "100 mg",
+  "dosage_form": "Tablet",
+  "generic": "Sildenafil Citrate",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Drugs for Erectile Dysfunction"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 50.15,
+  "strip_size": 4,
+  "box_size": 4
+ },
+ {
+  "medex_id": 6068,
+  "brand": "Ciaton",
+  "strength": "5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Tadalafil",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Drugs for Erectile Dysfunction"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 18.05,
+  "strip_size": 4,
+  "box_size": 4
+ },
+ {
+  "medex_id": 6069,
+  "brand": "Ciaton",
+  "strength": "10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Tadalafil",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Drugs for Erectile Dysfunction"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 35.11,
+  "strip_size": 4,
+  "box_size": 4
+ },
+ {
+  "medex_id": 6070,
+  "brand": "Ciaton",
+  "strength": "20 mg",
+  "dosage_form": "Tablet",
+  "generic": "Tadalafil",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Drugs for Erectile Dysfunction"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 60.18,
+  "strip_size": 4,
+  "box_size": 4
+ },
+ {
+  "medex_id": 32,
+  "brand": "Apitac",
+  "strength": "100 mg",
+  "dosage_form": "Tablet",
+  "generic": "Aceclofenac",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Drugs for Osteoarthritis",
+   "Drugs used for Rheumatoid Arthritis",
+   "Non-steroidal Anti-inflammatory Drugs (NSAIDs)"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 4.01,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 226,
+  "brand": "Acemox",
+  "strength": "250 mg",
+  "dosage_form": "Tablet",
+  "generic": "Acetazolamide",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Carbonic anhydrase inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 4,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 646,
+  "brand": "Amlopin",
+  "strength": "10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Amlodipine Besilate",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Calcium-channel blockers"
+  ],
+  "category": "otc",
+  "base_uom": "Pcs",
+  "unit_price": 7.02,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 647,
+  "brand": "Amlopin",
+  "strength": "5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Amlodipine Besilate",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Calcium-channel blockers"
+  ],
+  "category": "otc",
+  "base_uom": "Pcs",
+  "unit_price": 5.5,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 795,
+  "brand": "Amloten",
+  "strength": "5 mg+25 mg",
+  "dosage_form": "Tablet",
+  "generic": "Amlodipine Besilate + Atenolol",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Combined antihypertensive preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 5.27,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 796,
+  "brand": "Amloten",
+  "strength": "5 mg+50 mg",
+  "dosage_form": "Tablet",
+  "generic": "Amlodipine Besilate + Atenolol",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Combined antihypertensive preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 8,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 1098,
+  "brand": "Tenoloc",
+  "strength": "50 mg",
+  "dosage_form": "Tablet",
+  "generic": "Atenolol",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Beta-adrenoceptor blocking drugs",
+   "Beta-blockers"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 0.77,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 1204,
+  "brand": "Liptor",
+  "strength": "10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Atorvastatin Calcium",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Other Anti-anginal & Anti-ischaemic drugs",
+   "Statins"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 12,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 1205,
+  "brand": "Liptor",
+  "strength": "20 mg",
+  "dosage_form": "Tablet",
+  "generic": "Atorvastatin Calcium",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Other Anti-anginal & Anti-ischaemic drugs",
+   "Statins"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 20,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 2230,
+  "brand": "Protocid",
+  "strength": "20 mg",
+  "dosage_form": "Tablet (Enteric Coated)",
+  "generic": "Pantoprazole Sodium",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 5,
+  "strip_size": 14,
+  "box_size": 140
+ },
+ {
+  "medex_id": 2231,
+  "brand": "Protocid",
+  "strength": "40 mg",
+  "dosage_form": "Tablet (Enteric Coated)",
+  "generic": "Pantoprazole Sodium",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 7,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 2270,
+  "brand": "Rabizol",
+  "strength": "20 mg",
+  "dosage_form": "Tablet (Enteric Coated)",
+  "generic": "Rabeprazole Sodium",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 7,
+  "strip_size": 14,
+  "box_size": 140
+ },
+ {
+  "medex_id": 2423,
+  "brand": "Pilestop",
+  "strength": "450 mg+50 mg",
+  "dosage_form": "Tablet",
+  "generic": "Diosmin + Hesperidin",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Phlebotonic & Vascular protecting preparation"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 8.07,
+  "strip_size": 10,
+  "box_size": 20
+ },
+ {
+  "medex_id": 2432,
+  "brand": "A-Zyme",
+  "strength": "325 mg",
+  "dosage_form": "Tablet",
+  "generic": "Pancreatin",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Digestive Enzyme"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 3.51,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 2443,
+  "brand": "Uliv",
+  "strength": "150 mg",
+  "dosage_form": "Tablet",
+  "generic": "Ursodeoxycholic Acid",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Anti-gallstones drugs: Bile Acids"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 12.09,
+  "strip_size": 10,
+  "box_size": 20
+ },
+ {
+  "medex_id": 2444,
+  "brand": "Uliv",
+  "strength": "300 mg",
+  "dosage_form": "Tablet",
+  "generic": "Ursodeoxycholic Acid",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Anti-gallstones drugs: Bile Acids"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 25,
+  "strip_size": 10,
+  "box_size": 10
+ },
+ {
+  "medex_id": 2471,
+  "brand": "Tenoloc",
+  "strength": "100 mg",
+  "dosage_form": "Tablet",
+  "generic": "Atenolol",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Beta-adrenoceptor blocking drugs",
+   "Beta-blockers"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 1.37,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 2475,
+  "brand": "Betabis",
+  "strength": "2.5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Bisoprolol Fumarate",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Anti adrenergic agent (Beta blockers)",
+   "Beta-adrenoceptor blocking drugs",
+   "Beta-blockers"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 7,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 2476,
+  "brand": "Betabis",
+  "strength": "5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Bisoprolol Fumarate",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Anti adrenergic agent (Beta blockers)",
+   "Beta-adrenoceptor blocking drugs",
+   "Beta-blockers"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 11.5,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 2745,
+  "brand": "Losart",
+  "strength": "25 mg",
+  "dosage_form": "Tablet",
+  "generic": "Losartan Potassium",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Angiotensin-ll receptor blocker"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 5,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 2746,
+  "brand": "Losart",
+  "strength": "50 mg",
+  "dosage_form": "Tablet",
+  "generic": "Losartan Potassium",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Angiotensin-ll receptor blocker"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 10,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 2867,
+  "brand": "Edemide",
+  "strength": "20 mg+50 mg",
+  "dosage_form": "Tablet",
+  "generic": "Furosemide + Spironolactone",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Potassium-sparing diuretics",
+   "Potassium-sparing diuretics & Aldosterone antagonists"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 8.03,
+  "strip_size": 10,
+  "box_size": 40
+ },
+ {
+  "medex_id": 2868,
+  "brand": "Edemide",
+  "strength": "40 mg+50 mg",
+  "dosage_form": "Tablet",
+  "generic": "Furosemide + Spironolactone",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Potassium-sparing diuretics",
+   "Potassium-sparing diuretics & Aldosterone antagonists"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 10.03,
+  "strip_size": 10,
+  "box_size": 40
+ },
+ {
+  "medex_id": 2960,
+  "brand": "Losart Plus",
+  "strength": "50 mg+12.5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Losartan Potassium + Hydrochlorothiazide",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Combined antihypertensive preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 9,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 2961,
+  "brand": "Losart Plus",
+  "strength": "100 mg+12.5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Losartan Potassium + Hydrochlorothiazide",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Combined antihypertensive preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 12.03,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 3011,
+  "brand": "Angist SR",
+  "strength": "2.6 mg",
+  "dosage_form": "Tablet (Sustained Release)",
+  "generic": "Nitroglycerin",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Nitrates: Coronary vasodilators"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 5,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 3132,
+  "brand": "Angirid MR",
+  "strength": "35 mg",
+  "dosage_form": "Tablet (Modified Release)",
+  "generic": "Trimetazidine Dihydrochloride",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Other Anti-anginal & Anti-ischaemic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 10,
+  "strip_size": 10,
+  "box_size": 60
+ },
+ {
+  "medex_id": 3233,
+  "brand": "Dclot",
+  "strength": "75 mg",
+  "dosage_form": "Tablet",
+  "generic": "Clopidogrel Bisulphate",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Anti-platelet drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 12,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 3282,
+  "brand": "Ecosprin Plus",
+  "strength": "75 mg+75 mg",
+  "dosage_form": "Tablet",
+  "generic": "Clopidogrel + Aspirin",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Anti-platelet drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 12,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 3323,
+  "brand": "Tracid",
+  "strength": "500 mg",
+  "dosage_form": "Tablet",
+  "generic": "Tranexamic Acid",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Anti-fibrinolytic drugs",
+   "Haemostatic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 23.4,
+  "strip_size": 10,
+  "box_size": 20
+ },
+ {
+  "medex_id": 3359,
+  "brand": "Ecosprin",
+  "strength": "75 mg",
+  "dosage_form": "Tablet (Enteric Coated)",
+  "generic": "Aspirin",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Anti-platelet drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 0.8,
+  "strip_size": 14,
+  "box_size": 280
+ },
+ {
+  "medex_id": 3395,
+  "brand": "Rostab",
+  "strength": "10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Rosuvastatin Calcium",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Other Anti-anginal & Anti-ischaemic drugs",
+   "Statins"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 26,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 3396,
+  "brand": "Rostab",
+  "strength": "20 mg",
+  "dosage_form": "Tablet",
+  "generic": "Rosuvastatin Calcium",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Other Anti-anginal & Anti-ischaemic drugs",
+   "Statins"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 30,
+  "strip_size": 10,
+  "box_size": 20
+ },
+ {
+  "medex_id": 3721,
+  "brand": "Ketifen",
+  "strength": "1 mg",
+  "dosage_form": "Tablet",
+  "generic": "Ketotifen Fumarate",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Cromoglycate & related drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 4,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 3802,
+  "brand": "Monas",
+  "strength": "10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Montelukast Sodium",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Leukotriene receptor antagonists"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 17.5,
+  "strip_size": 15,
+  "box_size": 30
+ },
+ {
+  "medex_id": 4204,
+  "brand": "Sono",
+  "strength": "1 mg",
+  "dosage_form": "Tablet",
+  "generic": "Eszopiclone",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Miscellaneous sedatives & hypnotics"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 1.81,
+  "strip_size": null,
+  "box_size": 30
+ },
+ {
+  "medex_id": 4205,
+  "brand": "Sono",
+  "strength": "2 mg",
+  "dosage_form": "Tablet",
+  "generic": "Eszopiclone",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Miscellaneous sedatives & hypnotics"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 2.71,
+  "strip_size": null,
+  "box_size": 30
+ },
+ {
+  "medex_id": 4268,
+  "brand": "Tenil",
+  "strength": "3 mg",
+  "dosage_form": "Tablet",
+  "generic": "Bromazepam",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Benzodiazepine sedatives"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 9,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 4277,
+  "brand": "Cosium",
+  "strength": "10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Clobazam",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Benzodiazepine hypnotics"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 5,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 4348,
+  "brand": "Leanxit",
+  "strength": "0.5 mg+10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Flupentixol + Melitracen",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Combined anxiolytics & anti-depressant drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 5.01,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 4486,
+  "brand": "Elodep",
+  "strength": "5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Escitalopram Oxalate",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "SSRIs & related anti-depressant drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 8,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 4487,
+  "brand": "Elodep",
+  "strength": "10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Escitalopram Oxalate",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "SSRIs & related anti-depressant drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 12,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 4497,
+  "brand": "Dulox",
+  "strength": "20 mg",
+  "dosage_form": "Tablet (Delayed Release)",
+  "generic": "Duloxetine Hydrochloride",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Serotonin-norepinephrine reuptake inhibitor (SNRI)"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 8,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 4498,
+  "brand": "Dulox",
+  "strength": "30 mg",
+  "dosage_form": "Tablet (Delayed Release)",
+  "generic": "Duloxetine Hydrochloride",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Serotonin-norepinephrine reuptake inhibitor (SNRI)"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 12,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 4589,
+  "brand": "Norflu",
+  "strength": "0.5 mg+10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Fluphenazine + Nortriptyline",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Combined anxiolytics & anti-depressant drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 1.06,
+  "strip_size": null,
+  "box_size": 100
+ },
+ {
+  "medex_id": 4599,
+  "brand": "Cinazin",
+  "strength": "15 mg",
+  "dosage_form": "Tablet",
+  "generic": "Cinnarizine",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Anti vertigo drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 1.35,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 4620,
+  "brand": "Cinazin Plus",
+  "strength": "20 mg+40 mg",
+  "dosage_form": "Tablet",
+  "generic": "Cinnarizine + Dimenhydrinate",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Anti vertigo drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 2,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 4711,
+  "brand": "Nutramid",
+  "strength": "10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Metoclopramide Hydrochloride",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Anti-emetic drugs",
+   "Prokinetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 0.35,
+  "strip_size": null,
+  "box_size": 100
+ },
+ {
+  "medex_id": 4855,
+  "brand": "Leptic",
+  "strength": "0.5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Clonazepam",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Adjunct anti-epileptic drugs",
+   "Benzodiazepine hypnotics"
+  ],
+  "category": "controlled",
+  "base_uom": "Pcs",
+  "unit_price": 6.9,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 4856,
+  "brand": "Leptic",
+  "strength": "2 mg",
+  "dosage_form": "Tablet",
+  "generic": "Clonazepam",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Adjunct anti-epileptic drugs",
+   "Benzodiazepine hypnotics"
+  ],
+  "category": "controlled",
+  "base_uom": "Pcs",
+  "unit_price": 11.5,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 5102,
+  "brand": "Levopa",
+  "strength": "100 mg+10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Levodopa + Carbidopa",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Antiparkinson drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 4.01,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 5103,
+  "brand": "Levopa",
+  "strength": "250 mg+25 mg",
+  "dosage_form": "Tablet",
+  "generic": "Levodopa + Carbidopa",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Antiparkinson drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 7.52,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 5237,
+  "brand": "Gliclid",
+  "strength": "80 mg",
+  "dosage_form": "Tablet",
+  "generic": "Gliclazide",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Sulfonylureas"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 8,
+  "strip_size": 10,
+  "box_size": 60
+ },
+ {
+  "medex_id": 5283,
+  "brand": "Dactus",
+  "strength": "1 mg",
+  "dosage_form": "Tablet",
+  "generic": "Glimepiride",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Sulfonylureas"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 5,
+  "strip_size": 10,
+  "box_size": 60
+ },
+ {
+  "medex_id": 5284,
+  "brand": "Dactus",
+  "strength": "2 mg",
+  "dosage_form": "Tablet",
+  "generic": "Glimepiride",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Sulfonylureas"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 7.48,
+  "strip_size": 10,
+  "box_size": 60
+ },
+ {
+  "medex_id": 5285,
+  "brand": "Dactus",
+  "strength": "3 mg",
+  "dosage_form": "Tablet",
+  "generic": "Glimepiride",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Sulfonylureas"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 10,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 5365,
+  "brand": "Daomin",
+  "strength": "500 mg",
+  "dosage_form": "Tablet",
+  "generic": "Metformin Hydrochloride",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Biguanides"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 4,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 5366,
+  "brand": "Daomin",
+  "strength": "850 mg",
+  "dosage_form": "Tablet",
+  "generic": "Metformin Hydrochloride",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Biguanides"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 6,
+  "strip_size": 4,
+  "box_size": 40
+ },
+ {
+  "medex_id": 5367,
+  "brand": "Daomin XR",
+  "strength": "500 mg",
+  "dosage_form": "Tablet (Extended Release)",
+  "generic": "Metformin Hydrochloride",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Biguanides"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 7,
+  "strip_size": 10,
+  "box_size": 60
+ },
+ {
+  "medex_id": 5368,
+  "brand": "Daomin XR",
+  "strength": "1000 mg",
+  "dosage_form": "Tablet (Extended Release)",
+  "generic": "Metformin Hydrochloride",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Biguanides"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 9,
+  "strip_size": 6,
+  "box_size": 30
+ },
+ {
+  "medex_id": 5496,
+  "brand": "Lino",
+  "strength": "5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Linagliptin",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Dipeptidyl Peptidase-4 (DPP-4) inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 22,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 5504,
+  "brand": "Janvia",
+  "strength": "50 mg",
+  "dosage_form": "Tablet",
+  "generic": "Sitagliptin",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Dipeptidyl Peptidase-4 (DPP-4) inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 15.04,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 5505,
+  "brand": "Janvia",
+  "strength": "100 mg",
+  "dosage_form": "Tablet",
+  "generic": "Sitagliptin",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Dipeptidyl Peptidase-4 (DPP-4) inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 28.08,
+  "strip_size": 10,
+  "box_size": 10
+ },
+ {
+  "medex_id": 5541,
+  "brand": "Vildapin",
+  "strength": "50 mg",
+  "dosage_form": "Tablet",
+  "generic": "Vildagliptin",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Dipeptidyl Peptidase-4 (DPP-4) inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 15.04,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 5680,
+  "brand": "Janmet",
+  "strength": "50 mg+500 mg",
+  "dosage_form": "Tablet",
+  "generic": "Sitagliptin + Metformin Hydrochloride",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Combination Oral hypoglycemic preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 18,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 5681,
+  "brand": "Janmet",
+  "strength": "50 mg+1000 mg",
+  "dosage_form": "Tablet",
+  "generic": "Sitagliptin + Metformin Hydrochloride",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Combination Oral hypoglycemic preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 22,
+  "strip_size": 10,
+  "box_size": 20
+ },
+ {
+  "medex_id": 5720,
+  "brand": "Vildapin Plus",
+  "strength": "50 mg+500 mg",
+  "dosage_form": "Tablet",
+  "generic": "Vildagliptin + Metformin Hydrochloride",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Combination Oral hypoglycemic preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 19,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 5721,
+  "brand": "Vildapin Plus",
+  "strength": "50 mg+850 mg",
+  "dosage_form": "Tablet",
+  "generic": "Vildagliptin + Metformin Hydrochloride",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Combination Oral hypoglycemic preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 24.15,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 5733,
+  "brand": "Thyrolar",
+  "strength": "50 mcg",
+  "dosage_form": "Tablet",
+  "generic": "Levothyroxine Sodium",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Thyroid drugs & hormone"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 3,
+  "strip_size": 15,
+  "box_size": 90
+ },
+ {
+  "medex_id": 5776,
+  "brand": "Steron",
+  "strength": "0.5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Dexamethasone",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 1,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 23,
+  "brand": "Aclo",
+  "strength": "100 mg",
+  "dosage_form": "Tablet",
+  "generic": "Aceclofenac",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Drugs for Osteoarthritis",
+   "Drugs used for Rheumatoid Arthritis",
+   "Non-steroidal Anti-inflammatory Drugs (NSAIDs)"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 4,
+  "strip_size": 10,
+  "box_size": 160
+ },
+ {
+  "medex_id": 636,
+  "brand": "Amdin",
+  "strength": "5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Amlodipine Besilate",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Calcium-channel blockers"
+  ],
+  "category": "otc",
+  "base_uom": "Pcs",
+  "unit_price": 4.01,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 786,
+  "brand": "Amdin Plus",
+  "strength": "5 mg+50 mg",
+  "dosage_form": "Tablet",
+  "generic": "Amlodipine Besilate + Atenolol",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Combined antihypertensive preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 4.51,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 1079,
+  "brand": "Cardilock",
+  "strength": "50 mg",
+  "dosage_form": "Tablet",
+  "generic": "Atenolol",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Beta-adrenoceptor blocking drugs",
+   "Beta-blockers"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 0.77,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 1139,
+  "brand": "Atovin",
+  "strength": "10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Atorvastatin Calcium",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Other Anti-anginal & Anti-ischaemic drugs",
+   "Statins"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 10.03,
+  "strip_size": 10,
+  "box_size": 10
+ },
+ {
+  "medex_id": 1325,
+  "brand": "Dirin",
+  "strength": "10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Dicycloverine Hydrochloride",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Anticholinergics (antimuscarinics)/ Anti-spasmodics"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 2.01,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 1450,
+  "brand": "Tiemo",
+  "strength": "50 mg",
+  "dosage_form": "Tablet",
+  "generic": "Tiemonium Methylsulfate",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Anticholinergics"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 5,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 1553,
+  "brand": "Dompi",
+  "strength": "10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Domperidone Maleate",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Motility Stimulants",
+   "Motility stimulants/Dopamine antagonist",
+   "Prokinetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 2.5,
+  "strip_size": 10,
+  "box_size": 160
+ },
+ {
+  "medex_id": 2037,
+  "brand": "Esopra",
+  "strength": "20 mg",
+  "dosage_form": "Tablet (Enteric Coated)",
+  "generic": "Esomeprazole",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 4.01,
+  "strip_size": 14,
+  "box_size": 70
+ },
+ {
+  "medex_id": 2202,
+  "brand": "Pantopra",
+  "strength": "20 mg",
+  "dosage_form": "Tablet (Enteric Coated)",
+  "generic": "Pantoprazole Sodium",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 4.5,
+  "strip_size": 14,
+  "box_size": 42
+ },
+ {
+  "medex_id": 2203,
+  "brand": "Pantopra",
+  "strength": "40 mg",
+  "dosage_form": "Tablet (Enteric Coated)",
+  "generic": "Pantoprazole Sodium",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 6.5,
+  "strip_size": 14,
+  "box_size": 42
+ },
+ {
+  "medex_id": 2286,
+  "brand": "Adnix",
+  "strength": "500 mg",
+  "dosage_form": "Tablet",
+  "generic": "Nitazoxanide",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Anti-diarrhoeal antiprotozoal"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 10.03,
+  "strip_size": 6,
+  "box_size": 12
+ },
+ {
+  "medex_id": 2729,
+  "brand": "Losa",
+  "strength": "50 mg",
+  "dosage_form": "Tablet",
+  "generic": "Losartan Potassium",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Angiotensin-ll receptor blocker"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 6.02,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 3276,
+  "brand": "Clopidol Plus",
+  "strength": "75 mg+75 mg",
+  "dosage_form": "Tablet",
+  "generic": "Clopidogrel + Aspirin",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Anti-platelet drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 12.04,
+  "strip_size": 10,
+  "box_size": 20
+ },
+ {
+  "medex_id": 3561,
+  "brand": "Lebrod",
+  "strength": "1 mg",
+  "dosage_form": "Tablet",
+  "generic": "Levosalbutamol",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Short-acting selective & β2-adrenoceptor stimulants"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 0.75,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 3562,
+  "brand": "Lebrod",
+  "strength": "2 mg",
+  "dosage_form": "Tablet",
+  "generic": "Levosalbutamol",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Short-acting selective & β2-adrenoceptor stimulants"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 1.4,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 3795,
+  "brand": "Mokast",
+  "strength": "10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Montelukast Sodium",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Leukotriene receptor antagonists"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 12,
+  "strip_size": 10,
+  "box_size": 60
+ },
+ {
+  "medex_id": 4081,
+  "brand": "Brolyt",
+  "strength": "8 mg",
+  "dosage_form": "Tablet",
+  "generic": "Bromhexine Hydrochloride",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Cough expectorants & mucolytics"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 1,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 4250,
+  "brand": "Brozep",
+  "strength": "3 mg",
+  "dosage_form": "Tablet",
+  "generic": "Bromazepam",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Benzodiazepine sedatives"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 5,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 4371,
+  "brand": "Tixol",
+  "strength": "0.5 mg+10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Flupentixol + Melitracen",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Combined anxiolytics & anti-depressant drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 5,
+  "strip_size": 14,
+  "box_size": 56
+ },
+ {
+  "medex_id": 5223,
+  "brand": "Diaprid",
+  "strength": "80 mg",
+  "dosage_form": "Tablet",
+  "generic": "Gliclazide",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Sulfonylureas"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 7,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 5444,
+  "brand": "Metmin",
+  "strength": "850 mg",
+  "dosage_form": "Tablet",
+  "generic": "Metformin Hydrochloride",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Biguanides"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 5.5,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 5597,
+  "brand": "Piolit",
+  "strength": "15 mg",
+  "dosage_form": "Tablet",
+  "generic": "Pioglitazone",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Thiazolidinedione Group"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 8.02,
+  "strip_size": null,
+  "box_size": 30
+ },
+ {
+  "medex_id": 6095,
+  "brand": "Viev",
+  "strength": "10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Tadalafil",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Drugs for Erectile Dysfunction"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 35.11,
+  "strip_size": 4,
+  "box_size": 4
+ },
+ {
+  "medex_id": 595,
+  "brand": "Aminophylline",
+  "strength": "100 mg",
+  "dosage_form": "Tablet",
+  "generic": "Aminophylline",
+  "manufacturer": "Ambee Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Bronchodilator",
+   "Methyl xanthine derivatives",
+   "Respiratory stimulants: analeptics",
+   "Theophylline & related drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 0.38,
+  "strip_size": 10,
+  "box_size": 500
+ },
+ {
+  "medex_id": 1390,
+  "brand": "No-Spa",
+  "strength": "40 mg",
+  "dosage_form": "Tablet",
+  "generic": "Drotaverine Hydrochloride",
+  "manufacturer": "Ambee Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Anticholinergics"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 1.82,
+  "strip_size": 10,
+  "box_size": 200
+ },
+ {
+  "medex_id": 1503,
+  "brand": "Adorex",
+  "strength": "10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Domperidone Maleate",
+  "manufacturer": "Ambee Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Motility Stimulants",
+   "Motility stimulants/Dopamine antagonist",
+   "Prokinetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 2.5,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 2898,
+  "brand": "Verospiron Plus",
+  "strength": "20 mg+50 mg",
+  "dosage_form": "Tablet",
+  "generic": "Furosemide + Spironolactone",
+  "manufacturer": "Ambee Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Potassium-sparing diuretics",
+   "Potassium-sparing diuretics & Aldosterone antagonists"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 5.02,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 3151,
+  "brand": "Cerenin",
+  "strength": "5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Vinpocetine",
+  "manufacturer": "Ambee Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Cerebral vasodilator & Neurosensory oxygenator drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 3.55,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 4195,
+  "brand": "Noctin",
+  "strength": "5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Nitrazepam",
+  "manufacturer": "Ambee Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Benzodiazepine hypnotics"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 1,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 4264,
+  "brand": "Rem",
+  "strength": "3 mg",
+  "dosage_form": "Tablet",
+  "generic": "Bromazepam",
+  "manufacturer": "Ambee Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Benzodiazepine sedatives"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 4.5,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 4387,
+  "brand": "Perol",
+  "strength": "5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Haloperidol",
+  "manufacturer": "Ambee Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Butyrophenone drugs",
+   "Drugs used in tremor, tics & related disorder"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 0.51,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 1425,
+  "brand": "Isonil",
+  "strength": "5 mg",
+  "dosage_form": "Tablet",
+  "generic": "Oxyphenonium Bromide",
+  "manufacturer": "Amico Laboratories Ltd.",
+  "drug_classes": [
+   "Anticholinergics (antimuscarinics)/ Anti-spasmodics"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 1.41,
+  "strip_size": null,
+  "box_size": 100
+ },
+ {
+  "medex_id": 1660,
+  "brand": "Xepadon",
+  "strength": "10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Domperidone Maleate",
+  "manufacturer": "Amico Laboratories Ltd.",
+  "drug_classes": [
+   "Motility Stimulants",
+   "Motility stimulants/Dopamine antagonist",
+   "Prokinetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 2,
+  "strip_size": null,
+  "box_size": 50
+ },
+ {
+  "medex_id": 2212,
+  "brand": "Panzol",
+  "strength": "20 mg",
+  "dosage_form": "Tablet (Enteric Coated)",
+  "generic": "Pantoprazole Sodium",
+  "manufacturer": "Amico Laboratories Ltd.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 3.5,
+  "strip_size": null,
+  "box_size": 30
+ },
+ {
+  "medex_id": 2213,
+  "brand": "Panzol",
+  "strength": "40 mg",
+  "dosage_form": "Tablet (Enteric Coated)",
+  "generic": "Pantoprazole Sodium",
+  "manufacturer": "Amico Laboratories Ltd.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 5.5,
+  "strip_size": null,
+  "box_size": 30
+ },
+ {
+  "medex_id": 2742,
+  "brand": "Losaron",
+  "strength": "50 mg",
+  "dosage_form": "Tablet",
+  "generic": "Losartan Potassium",
+  "manufacturer": "Amico Laboratories Ltd.",
+  "drug_classes": [
+   "Angiotensin-ll receptor blocker"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 5,
+  "strip_size": null,
+  "box_size": 30
+ },
+ {
+  "medex_id": 4263,
+  "brand": "Relaxium",
+  "strength": "3 mg",
+  "dosage_form": "Tablet",
+  "generic": "Bromazepam",
+  "manufacturer": "Amico Laboratories Ltd.",
+  "drug_classes": [
+   "Benzodiazepine sedatives"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 4,
+  "strip_size": null,
+  "box_size": 30
+ },
+ {
+  "medex_id": 4322,
+  "brand": "Amilax",
+  "strength": "0.5 mg+10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Flupentixol + Melitracen",
+  "manufacturer": "Amico Laboratories Ltd.",
+  "drug_classes": [
+   "Combined anxiolytics & anti-depressant drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 3.2,
+  "strip_size": null,
+  "box_size": 50
+ },
+ {
+  "medex_id": 4580,
+  "brand": "Amival",
+  "strength": "0.5 mg+10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Fluphenazine + Nortriptyline",
+  "manufacturer": "Amico Laboratories Ltd.",
+  "drug_classes": [
+   "Combined anxiolytics & anti-depressant drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 0.8,
+  "strip_size": null,
+  "box_size": 100
+ },
+ {
+  "medex_id": 5471,
+  "brand": "Ruzmet",
+  "strength": "500 mg",
+  "dosage_form": "Tablet",
+  "generic": "Metformin Hydrochloride",
+  "manufacturer": "Amico Laboratories Ltd.",
+  "drug_classes": [
+   "Biguanides"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 8.33,
+  "strip_size": null,
+  "box_size": 30
+ },
+ {
+  "medex_id": 2307,
+  "brand": "Nitalet",
+  "strength": "500 mg",
+  "dosage_form": "Tablet",
+  "generic": "Nitazoxanide",
+  "manufacturer": "Amulet Pharmaceuticals Ltd.",
+  "drug_classes": [
+   "Anti-diarrhoeal antiprotozoal"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 10.03,
+  "strip_size": null,
+  "box_size": 12
+ },
+ {
+  "medex_id": 3832,
+  "brand": "Montilet",
+  "strength": "10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Montelukast Sodium",
+  "manufacturer": "Amulet Pharmaceuticals Ltd.",
+  "drug_classes": [
+   "Leukotriene receptor antagonists"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 15.05,
+  "strip_size": null,
+  "box_size": 10
+ },
+ {
+  "medex_id": 4650,
+  "brand": "Pyrizin",
+  "strength": "25 mg+50 mg",
+  "dosage_form": "Tablet",
+  "generic": "Meclizine + Pyridoxine",
+  "manufacturer": "Amulet Pharmaceuticals Ltd.",
+  "drug_classes": [
+   "Anti-emetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 3.01,
+  "strip_size": null,
+  "box_size": 50
+ },
+ {
+  "medex_id": 30,
+  "brand": "Apeclo",
+  "strength": "100 mg",
+  "dosage_form": "Tablet",
+  "generic": "Aceclofenac",
+  "manufacturer": "Apex Pharma Ltd.",
+  "drug_classes": [
+   "Drugs for Osteoarthritis",
+   "Drugs used for Rheumatoid Arthritis",
+   "Non-steroidal Anti-inflammatory Drugs (NSAIDs)"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 4,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 31,
+  "brand": "Apeclo SR",
+  "strength": "200 mg",
+  "dosage_form": "Tablet (Sustained Release)",
+  "generic": "Aceclofenac",
+  "manufacturer": "Apex Pharma Ltd.",
+  "drug_classes": [
+   "Drugs for Osteoarthritis",
+   "Drugs used for Rheumatoid Arthritis",
+   "Non-steroidal Anti-inflammatory Drugs (NSAIDs)"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 7,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 806,
+  "brand": "Angical",
+  "strength": "5 mg+50 mg",
+  "dosage_form": "Tablet",
+  "generic": "Amlodipine Besilate + Atenolol",
+  "manufacturer": "Apex Pharma Ltd.",
+  "drug_classes": [
+   "Combined antihypertensive preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 7,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 1258,
+  "brand": "Zapitor",
+  "strength": "10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Atorvastatin Calcium",
+  "manufacturer": "Apex Pharma Ltd.",
+  "drug_classes": [
+   "Other Anti-anginal & Anti-ischaemic drugs",
+   "Statins"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 12.65,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 1490,
+  "brand": "Visnor",
+  "strength": "50 mg",
+  "dosage_form": "Tablet",
+  "generic": "Tiemonium Methylsulfate",
+  "manufacturer": "Apex Pharma Ltd.",
+  "drug_classes": [
+   "Anticholinergics"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 8,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 2085,
+  "brand": "Nexe",
+  "strength": "20 mg",
+  "dosage_form": "Tablet (Enteric Coated)",
+  "generic": "Esomeprazole",
+  "manufacturer": "Apex Pharma Ltd.",
+  "drug_classes": [],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 7,
+  "strip_size": 10,
+  "box_size": 60
+ },
+ {
+  "medex_id": 2209,
+  "brand": "Pantrol",
+  "strength": "20 mg",
+  "dosage_form": "Tablet (Enteric Coated)",
+  "generic": "Pantoprazole Sodium",
+  "manufacturer": "Apex Pharma Ltd.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 4.5,
+  "strip_size": 10,
+  "box_size": 60
+ },
+ {
+  "medex_id": 2744,
+  "brand": "Losarpex",
+  "strength": "50 mg",
+  "dosage_form": "Tablet",
+  "generic": "Losartan Potassium",
+  "manufacturer": "Apex Pharma Ltd.",
+  "drug_classes": [
+   "Angiotensin-ll receptor blocker"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 8,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 3820,
+  "brand": "Montelon",
+  "strength": "10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Montelukast Sodium",
+  "manufacturer": "Apex Pharma Ltd.",
+  "drug_classes": [
+   "Leukotriene receptor antagonists"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 16,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 4353,
+  "brand": "Mixit",
+  "strength": "0.5 mg+10 mg",
+  "dosage_form": "Tablet",
+  "generic": "Flupentixol + Melitracen",
+  "manufacturer": "Apex Pharma Ltd.",
+  "drug_classes": [
+   "Combined anxiolytics & anti-depressant drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 5,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 229,
+  "brand": "Soritec",
+  "strength": "10 mg",
+  "dosage_form": "Capsule",
+  "generic": "Acitretin",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Oral Retinoid preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 45.14,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 230,
+  "brand": "Soritec",
+  "strength": "25 mg",
+  "dosage_form": "Capsule",
+  "generic": "Acitretin",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Oral Retinoid preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 85.26,
+  "strip_size": 10,
+  "box_size": 10
+ },
+ {
+  "medex_id": 526,
+  "brand": "Amantril",
+  "strength": "100 mg",
+  "dosage_form": "Capsule",
+  "generic": "Amantadine Hydrochloride",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Respiratory viral infections (Influenza)"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 10,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 1968,
+  "brand": "Xeldrin",
+  "strength": "10 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Omeprazole",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 3,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 1969,
+  "brand": "Xeldrin",
+  "strength": "20 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Omeprazole",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 6,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 1970,
+  "brand": "Xeldrin",
+  "strength": "40 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Omeprazole",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 9,
+  "strip_size": 8,
+  "box_size": 40
+ },
+ {
+  "medex_id": 2024,
+  "brand": "Esomep",
+  "strength": "20 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Esomeprazole",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 7.02,
+  "strip_size": 10,
+  "box_size": 50
+ },
+ {
+  "medex_id": 2025,
+  "brand": "Esomep",
+  "strength": "40 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Esomeprazole",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 9.03,
+  "strip_size": 8,
+  "box_size": 40
+ },
+ {
+  "medex_id": 2260,
+  "brand": "Paricel",
+  "strength": "20 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Rabeprazole Sodium",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 8,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 4976,
+  "brand": "Gabarol",
+  "strength": "25 mg",
+  "dosage_form": "Capsule",
+  "generic": "Pregabalin",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Adjunct anti-epileptic drugs",
+   "Primary anti-epileptic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 11,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 4978,
+  "brand": "Gabarol",
+  "strength": "50 mg",
+  "dosage_form": "Capsule",
+  "generic": "Pregabalin",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Adjunct anti-epileptic drugs",
+   "Primary anti-epileptic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 15,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 4979,
+  "brand": "Gabarol",
+  "strength": "75 mg",
+  "dosage_form": "Capsule",
+  "generic": "Pregabalin",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Adjunct anti-epileptic drugs",
+   "Primary anti-epileptic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 20,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 4980,
+  "brand": "Gabarol",
+  "strength": "100 mg",
+  "dosage_form": "Capsule",
+  "generic": "Pregabalin",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Adjunct anti-epileptic drugs",
+   "Primary anti-epileptic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 25,
+  "strip_size": 10,
+  "box_size": 20
+ },
+ {
+  "medex_id": 4981,
+  "brand": "Gabarol",
+  "strength": "150 mg",
+  "dosage_form": "Capsule",
+  "generic": "Pregabalin",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Adjunct anti-epileptic drugs",
+   "Primary anti-epileptic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 35,
+  "strip_size": 10,
+  "box_size": 20
+ },
+ {
+  "medex_id": 5170,
+  "brand": "Ornical",
+  "strength": "120 mg",
+  "dosage_form": "Capsule",
+  "generic": "Orlistat",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Appetite suppressant drugs/Anti-obesity drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 55,
+  "strip_size": 10,
+  "box_size": 20
+ },
+ {
+  "medex_id": 6290,
+  "brand": "Fluclox",
+  "strength": "250 mg",
+  "dosage_form": "Capsule",
+  "generic": "Flucloxacillin Sodium",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Narrow spectrum penicillin"
+  ],
+  "category": "antibiotic",
+  "base_uom": "Pcs",
+  "unit_price": 8,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 6291,
+  "brand": "Fluclox",
+  "strength": "500 mg",
+  "dosage_form": "Capsule",
+  "generic": "Flucloxacillin Sodium",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Narrow spectrum penicillin"
+  ],
+  "category": "antibiotic",
+  "base_uom": "Pcs",
+  "unit_price": 14,
+  "strip_size": 10,
+  "box_size": 40
+ },
+ {
+  "medex_id": 1924,
+  "brand": "PPI",
+  "strength": "20 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Omeprazole",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 6,
+  "strip_size": 14,
+  "box_size": 140
+ },
+ {
+  "medex_id": 1925,
+  "brand": "PPI",
+  "strength": "40 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Omeprazole",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 9,
+  "strip_size": 10,
+  "box_size": 40
+ },
+ {
+  "medex_id": 2073,
+  "brand": "Maxima",
+  "strength": "20 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Esomeprazole",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 7,
+  "strip_size": 14,
+  "box_size": 140
+ },
+ {
+  "medex_id": 2074,
+  "brand": "Maxima",
+  "strength": "40 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Esomeprazole",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 10,
+  "strip_size": 10,
+  "box_size": 40
+ },
+ {
+  "medex_id": 3344,
+  "brand": "Lipidof",
+  "strength": "200 mg",
+  "dosage_form": "Capsule",
+  "generic": "Fenofibrate",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Fibrates"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 7.04,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 4997,
+  "brand": "Neugalin",
+  "strength": "50 mg",
+  "dosage_form": "Capsule",
+  "generic": "Pregabalin",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Adjunct anti-epileptic drugs",
+   "Primary anti-epileptic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 14.6,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 4998,
+  "brand": "Neugalin",
+  "strength": "75 mg",
+  "dosage_form": "Capsule",
+  "generic": "Pregabalin",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Adjunct anti-epileptic drugs",
+   "Primary anti-epileptic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 18.45,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 6171,
+  "brand": "A-Clox",
+  "strength": "500 mg",
+  "dosage_form": "Capsule",
+  "generic": "Cloxacillin Sodium",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Narrow spectrum penicillin"
+  ],
+  "category": "antibiotic",
+  "base_uom": "Pcs",
+  "unit_price": 5.98,
+  "strip_size": 4,
+  "box_size": 100
+ },
+ {
+  "medex_id": 6210,
+  "brand": "A-Flox",
+  "strength": "250 mg",
+  "dosage_form": "Capsule",
+  "generic": "Flucloxacillin Sodium",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Narrow spectrum penicillin"
+  ],
+  "category": "antibiotic",
+  "base_uom": "Pcs",
+  "unit_price": 8,
+  "strip_size": 4,
+  "box_size": 48
+ },
+ {
+  "medex_id": 6211,
+  "brand": "A-Flox",
+  "strength": "500 mg",
+  "dosage_form": "Capsule",
+  "generic": "Flucloxacillin Sodium",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Narrow spectrum penicillin"
+  ],
+  "category": "antibiotic",
+  "base_uom": "Pcs",
+  "unit_price": 14,
+  "strip_size": 4,
+  "box_size": 48
+ },
+ {
+  "medex_id": 1867,
+  "brand": "Omepra",
+  "strength": "20 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Omeprazole",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 4.01,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 1868,
+  "brand": "Omepra",
+  "strength": "40 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Omeprazole",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 7.02,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 1843,
+  "brand": "OM",
+  "strength": "20 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Omeprazole",
+  "manufacturer": "Ambee Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 4,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 1844,
+  "brand": "OM",
+  "strength": "40 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Omeprazole",
+  "manufacturer": "Ambee Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 7,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 4165,
+  "brand": "Aluctin",
+  "strength": "30 mg",
+  "dosage_form": "Capsule",
+  "generic": "Flurazepam",
+  "manufacturer": "Ambee Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Benzodiazepine hypnotics"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 6,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 1819,
+  "brand": "Healer",
+  "strength": "20 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Omeprazole",
+  "manufacturer": "Amico Laboratories Ltd.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 4,
+  "strip_size": null,
+  "box_size": 50
+ },
+ {
+  "medex_id": 2127,
+  "brand": "Lansopril",
+  "strength": "30 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Lansoprazole",
+  "manufacturer": "Amico Laboratories Ltd.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 5.5,
+  "strip_size": null,
+  "box_size": 30
+ },
+ {
+  "medex_id": 1856,
+  "brand": "Omelet",
+  "strength": "20 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Omeprazole",
+  "manufacturer": "Amulet Pharmaceuticals Ltd.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 5.02,
+  "strip_size": null,
+  "box_size": 60
+ },
+ {
+  "medex_id": 1857,
+  "brand": "Omelet",
+  "strength": "40 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Omeprazole",
+  "manufacturer": "Amulet Pharmaceuticals Ltd.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 7.02,
+  "strip_size": null,
+  "box_size": 30
+ },
+ {
+  "medex_id": 2028,
+  "brand": "Esomo",
+  "strength": "20 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Esomeprazole",
+  "manufacturer": "Amulet Pharmaceuticals Ltd.",
+  "drug_classes": [],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 6.02,
+  "strip_size": 10,
+  "box_size": 60
+ },
+ {
+  "medex_id": 2029,
+  "brand": "Esomo",
+  "strength": "40 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Esomeprazole",
+  "manufacturer": "Amulet Pharmaceuticals Ltd.",
+  "drug_classes": [],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 8.03,
+  "strip_size": 6,
+  "box_size": 30
+ },
+ {
+  "medex_id": 1802,
+  "brand": "Aspra",
+  "strength": "20 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Omeprazole",
+  "manufacturer": "Apex Pharma Ltd.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 5,
+  "strip_size": 10,
+  "box_size": 60
+ },
+ {
+  "medex_id": 2086,
+  "brand": "Nexe",
+  "strength": "40 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Esomeprazole",
+  "manufacturer": "Apex Pharma Ltd.",
+  "drug_classes": [],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 10,
+  "strip_size": 10,
+  "box_size": 60
+ },
+ {
+  "medex_id": 3319,
+  "brand": "Hemostop",
+  "strength": "500 mg",
+  "dosage_form": "Capsule",
+  "generic": "Tranexamic Acid",
+  "manufacturer": "Apex Pharma Ltd.",
+  "drug_classes": [
+   "Anti-fibrinolytic drugs",
+   "Haemostatic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 20,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 1820,
+  "brand": "HK",
+  "strength": "20 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Omeprazole",
+  "manufacturer": "Apollo Pharmaceutical Ltd.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 5,
+  "strip_size": null,
+  "box_size": 100
+ },
+ {
+  "medex_id": 1863,
+  "brand": "Omep",
+  "strength": "10 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Omeprazole",
+  "manufacturer": "Aristopharma Ltd.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 2,
+  "strip_size": 10,
+  "box_size": 60
+ },
+ {
+  "medex_id": 1864,
+  "brand": "Omep",
+  "strength": "20 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Omeprazole",
+  "manufacturer": "Aristopharma Ltd.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 6,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 1865,
+  "brand": "Omep",
+  "strength": "40 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Omeprazole",
+  "manufacturer": "Aristopharma Ltd.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 8,
+  "strip_size": 7,
+  "box_size": 28
+ },
+ {
+  "medex_id": 1992,
+  "brand": "Emep",
+  "strength": "20 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Esomeprazole",
+  "manufacturer": "Aristopharma Ltd.",
+  "drug_classes": [],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 8,
+  "strip_size": 10,
+  "box_size": 60
+ },
+ {
+  "medex_id": 1993,
+  "brand": "Emep",
+  "strength": "40 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Esomeprazole",
+  "manufacturer": "Aristopharma Ltd.",
+  "drug_classes": [],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 11,
+  "strip_size": 10,
+  "box_size": 40
+ },
+ {
+  "medex_id": 3350,
+  "brand": "Tigicon",
+  "strength": "200 mg",
+  "dosage_form": "Capsule",
+  "generic": "Fenofibrate",
+  "manufacturer": "Aristopharma Ltd.",
+  "drug_classes": [
+   "Fibrates"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 7,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 1888,
+  "brand": "Ometor",
+  "strength": "20 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Omeprazole",
+  "manufacturer": "Astra Biopharmaceuticals Ltd.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 6,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 5054,
+  "brand": "Pegamax",
+  "strength": "50 mg",
+  "dosage_form": "Capsule",
+  "generic": "Pregabalin",
+  "manufacturer": "Astra Biopharmaceuticals Ltd.",
+  "drug_classes": [
+   "Adjunct anti-epileptic drugs",
+   "Primary anti-epileptic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 12,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 5055,
+  "brand": "Pegamax",
+  "strength": "75 mg",
+  "dosage_form": "Capsule",
+  "generic": "Pregabalin",
+  "manufacturer": "Astra Biopharmaceuticals Ltd.",
+  "drug_classes": [
+   "Adjunct anti-epileptic drugs",
+   "Primary anti-epileptic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 16,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 6278,
+  "brand": "Fluc",
+  "strength": "500 mg",
+  "dosage_form": "Capsule",
+  "generic": "Flucloxacillin Sodium",
+  "manufacturer": "Astra Biopharmaceuticals Ltd.",
+  "drug_classes": [
+   "Narrow spectrum penicillin"
+  ],
+  "category": "antibiotic",
+  "base_uom": "Pcs",
+  "unit_price": 10,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 1421,
+  "brand": "Veripel SR",
+  "strength": "200 mg",
+  "dosage_form": "Capsule (Sustained Release)",
+  "generic": "Mebeverine Hydrochloride",
+  "manufacturer": "Beacon Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Anticholinergics"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 9.03,
+  "strip_size": 8,
+  "box_size": 32
+ },
+ {
+  "medex_id": 1972,
+  "brand": "Xelopes",
+  "strength": "20 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Omeprazole",
+  "manufacturer": "Beacon Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 5.02,
+  "strip_size": 10,
+  "box_size": 120
+ },
+ {
+  "medex_id": 1973,
+  "brand": "Xelopes",
+  "strength": "40 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Omeprazole",
+  "manufacturer": "Beacon Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 7.02,
+  "strip_size": 6,
+  "box_size": 30
+ },
+ {
+  "medex_id": 2039,
+  "brand": "Esoprex",
+  "strength": "20 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Esomeprazole",
+  "manufacturer": "Beacon Pharmaceuticals PLC.",
+  "drug_classes": [],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 8,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 2040,
+  "brand": "Esoprex",
+  "strength": "40 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Esomeprazole",
+  "manufacturer": "Beacon Pharmaceuticals PLC.",
+  "drug_classes": [],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 11,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 2411,
+  "brand": "Lubilax",
+  "strength": "8 mcg",
+  "dosage_form": "Capsule",
+  "generic": "Lubiprostone",
+  "manufacturer": "Beacon Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Other laxative preparations"
+  ],
+  "category": "otc",
+  "base_uom": "Pcs",
+  "unit_price": 15.05,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 5044,
+  "brand": "Regab",
+  "strength": "25 mg",
+  "dosage_form": "Capsule",
+  "generic": "Pregabalin",
+  "manufacturer": "Beacon Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Adjunct anti-epileptic drugs",
+   "Primary anti-epileptic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 10,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 5045,
+  "brand": "Regab",
+  "strength": "50 mg",
+  "dosage_form": "Capsule",
+  "generic": "Pregabalin",
+  "manufacturer": "Beacon Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Adjunct anti-epileptic drugs",
+   "Primary anti-epileptic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 15,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 5046,
+  "brand": "Regab",
+  "strength": "75 mg",
+  "dosage_form": "Capsule",
+  "generic": "Pregabalin",
+  "manufacturer": "Beacon Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Adjunct anti-epileptic drugs",
+   "Primary anti-epileptic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 19,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 1943,
+  "brand": "Proceptin",
+  "strength": "20 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Omeprazole",
+  "manufacturer": "Beximco Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 5,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 1944,
+  "brand": "Proceptin",
+  "strength": "40 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Omeprazole",
+  "manufacturer": "Beximco Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 8,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 2136,
+  "brand": "Protolan",
+  "strength": "30 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Lansoprazole",
+  "manufacturer": "Beximco Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 6,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 2256,
+  "brand": "Acifix",
+  "strength": "20 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Rabeprazole Sodium",
+  "manufacturer": "Beximco Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 8,
+  "strip_size": 10,
+  "box_size": 60
+ },
+ {
+  "medex_id": 3347,
+  "brand": "Lofat",
+  "strength": "200 mg",
+  "dosage_form": "Capsule",
+  "generic": "Fenofibrate",
+  "manufacturer": "Beximco Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Fibrates"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 6,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 4507,
+  "brand": "Modipran",
+  "strength": "20 mg",
+  "dosage_form": "Capsule",
+  "generic": "Fluoxetine Hydrochloride",
+  "manufacturer": "Beximco Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Phenothiazine related drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 2.89,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 4992,
+  "brand": "Nervalin",
+  "strength": "50 mg",
+  "dosage_form": "Capsule",
+  "generic": "Pregabalin",
+  "manufacturer": "Beximco Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Adjunct anti-epileptic drugs",
+   "Primary anti-epileptic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 15,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 4993,
+  "brand": "Nervalin",
+  "strength": "75 mg",
+  "dosage_form": "Capsule",
+  "generic": "Pregabalin",
+  "manufacturer": "Beximco Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Adjunct anti-epileptic drugs",
+   "Primary anti-epileptic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 20,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 6271,
+  "brand": "Flubex",
+  "strength": "250 mg",
+  "dosage_form": "Capsule",
+  "generic": "Flucloxacillin Sodium",
+  "manufacturer": "Beximco Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Narrow spectrum penicillin"
+  ],
+  "category": "antibiotic",
+  "base_uom": "Pcs",
+  "unit_price": 5.5,
+  "strip_size": 6,
+  "box_size": 60
+ },
+ {
+  "medex_id": 6272,
+  "brand": "Flubex",
+  "strength": "500 mg",
+  "dosage_form": "Capsule",
+  "generic": "Flucloxacillin Sodium",
+  "manufacturer": "Beximco Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Narrow spectrum penicillin"
+  ],
+  "category": "antibiotic",
+  "base_uom": "Pcs",
+  "unit_price": 12,
+  "strip_size": 6,
+  "box_size": 30
+ },
+ {
+  "medex_id": 1823,
+  "brand": "Inpro",
+  "strength": "20 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Omeprazole",
+  "manufacturer": "Biopharma Limited",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 5,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 1824,
+  "brand": "Inpro",
+  "strength": "40 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Omeprazole",
+  "manufacturer": "Biopharma Limited",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 8,
+  "strip_size": 10,
+  "box_size": 60
+ },
+ {
+  "medex_id": 2007,
+  "brand": "Esocon",
+  "strength": "20 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Esomeprazole",
+  "manufacturer": "Biopharma Limited",
+  "drug_classes": [],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 7,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 2008,
+  "brand": "Esocon",
+  "strength": "40 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Esomeprazole",
+  "manufacturer": "Biopharma Limited",
+  "drug_classes": [],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 10,
+  "strip_size": 10,
+  "box_size": 60
+ },
+ {
+  "medex_id": 2133,
+  "brand": "Lasocon",
+  "strength": "30 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Lansoprazole",
+  "manufacturer": "Biopharma Limited",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 6,
+  "strip_size": 4,
+  "box_size": 28
+ },
+ {
+  "medex_id": 3308,
+  "brand": "Bionex",
+  "strength": "500 mg",
+  "dosage_form": "Capsule",
+  "generic": "Tranexamic Acid",
+  "manufacturer": "Biopharma Limited",
+  "drug_classes": [
+   "Anti-fibrinolytic drugs",
+   "Haemostatic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 16,
+  "strip_size": 10,
+  "box_size": 20
+ },
+ {
+  "medex_id": 4982,
+  "brand": "Lirica",
+  "strength": "75 mg",
+  "dosage_form": "Capsule",
+  "generic": "Pregabalin",
+  "manufacturer": "Biopharma Limited",
+  "drug_classes": [
+   "Adjunct anti-epileptic drugs",
+   "Primary anti-epileptic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 18,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 1833,
+  "brand": "Losek",
+  "strength": "20 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Omeprazole",
+  "manufacturer": "Bristol Pharmaceuticals Ltd.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 4,
+  "strip_size": null,
+  "box_size": 60
+ },
+ {
+  "medex_id": 1834,
+  "brand": "Losek",
+  "strength": "40 mg",
+  "dosage_form": "Capsule (Enteric Coated)",
+  "generic": "Omeprazole",
+  "manufacturer": "Bristol Pharmaceuticals Ltd.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 7,
+  "strip_size": null,
+  "box_size": 30
+ },
+ {
+  "medex_id": 297,
+  "brand": "Ben-A",
+  "strength": "400 mg",
+  "dosage_form": "Chewable Tablet",
+  "generic": "Albendazole",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Anthelmintic"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 5.01,
+  "strip_size": 1,
+  "box_size": 25
+ },
+ {
+  "medex_id": 3800,
+  "brand": "Monas",
+  "strength": "4 mg",
+  "dosage_form": "Chewable Tablet",
+  "generic": "Montelukast Sodium",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Leukotriene receptor antagonists"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 7,
+  "strip_size": 15,
+  "box_size": 45
+ },
+ {
+  "medex_id": 3801,
+  "brand": "Monas",
+  "strength": "5 mg",
+  "dosage_form": "Chewable Tablet",
+  "generic": "Montelukast Sodium",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Leukotriene receptor antagonists"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 9,
+  "strip_size": 15,
+  "box_size": 45
+ },
+ {
+  "medex_id": 303,
+  "brand": "Chuben DS",
+  "strength": "400 mg",
+  "dosage_form": "Chewable Tablet",
+  "generic": "Albendazole",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Anthelmintic"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 5,
+  "strip_size": 4,
+  "box_size": 48
+ },
+ {
+  "medex_id": 346,
+  "brand": "Zoben",
+  "strength": "400 mg",
+  "dosage_form": "Chewable Tablet",
+  "generic": "Albendazole",
+  "manufacturer": "Amico Laboratories Ltd.",
+  "drug_classes": [
+   "Anthelmintic"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 4.5,
+  "strip_size": null,
+  "box_size": 50
+ },
+ {
+  "medex_id": 477,
+  "brand": "Magnogel",
+  "strength": "250 mg+400 mg",
+  "dosage_form": "Chewable Tablet",
+  "generic": "Aluminium Hydroxide + Magnesium Hydroxide",
+  "manufacturer": "Amico Laboratories Ltd.",
+  "drug_classes": [
+   "Antacids"
+  ],
+  "category": "otc",
+  "base_uom": "Pcs",
+  "unit_price": 0.73,
+  "strip_size": null,
+  "box_size": 200
+ },
+ {
+  "medex_id": 510,
+  "brand": "Peptacid",
+  "strength": "200 mg+200 mg+30 mg",
+  "dosage_form": "Chewable Tablet",
+  "generic": "Aluminium Hydroxide + Magnesium Hydroxide + Simethicone",
+  "manufacturer": "Amico Laboratories Ltd.",
+  "drug_classes": [
+   "Antacids"
+  ],
+  "category": "otc",
+  "base_uom": "Pcs",
+  "unit_price": 1,
+  "strip_size": null,
+  "box_size": 100
+ },
+ {
+  "medex_id": 3835,
+  "brand": "Montril",
+  "strength": "5 mg",
+  "dosage_form": "Chewable Tablet",
+  "generic": "Montelukast Sodium",
+  "manufacturer": "Aristopharma Ltd.",
+  "drug_classes": [
+   "Leukotriene receptor antagonists"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 8,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 4606,
+  "brand": "Acliz",
+  "strength": "50 mg",
+  "dosage_form": "Chewable Tablet",
+  "generic": "Meclizine Hydrochloride",
+  "manufacturer": "Aristopharma Ltd.",
+  "drug_classes": [
+   "Anti-emetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 2.5,
+  "strip_size": 10,
+  "box_size": 100
+ },
+ {
+  "medex_id": 338,
+  "brand": "Verben",
+  "strength": "400 mg",
+  "dosage_form": "Chewable Tablet",
+  "generic": "Albendazole",
+  "manufacturer": "Astra Biopharmaceuticals Ltd.",
+  "drug_classes": [
+   "Anthelmintic"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 4,
+  "strip_size": 10,
+  "box_size": 30
+ },
+ {
+  "medex_id": 1475,
+  "brand": "Tynium",
+  "strength": "10 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Tiemonium Methylsulfate",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Anticholinergics"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 88,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 3455,
+  "brand": "Brodil",
+  "strength": "2 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Salbutamol",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Short-acting selective & β2-adrenoceptor stimulants"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 23,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 3556,
+  "brand": "Brodil Levo",
+  "strength": "1 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Levosalbutamol",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Short-acting selective & β2-adrenoceptor stimulants"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 32,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "50 ml bottle"
+ },
+ {
+  "medex_id": 3737,
+  "brand": "Prosma",
+  "strength": "1 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Ketotifen Fumarate",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Cromoglycate & related drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 76,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 4016,
+  "brand": "Dixar Plus",
+  "strength": "(20 mg+10 mg+2.5 mg)/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Dextromethorphan + Phenylephrine + Triprolidine",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Combined cough suppressants"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 110,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 4061,
+  "brand": "Myrox",
+  "strength": "15 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Ambroxol Hydrochloride",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Cough expectorants & mucolytics"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 50,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 4889,
+  "brand": "Serontin",
+  "strength": "250 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Ethosuximide",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Primary anti-epileptic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 130.39,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "70 ml bottle"
+ },
+ {
+  "medex_id": 5152,
+  "brand": "Memopil",
+  "strength": "500 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Piracetam",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Adjunct anti-epileptic drugs",
+   "Drugs used in tremor, tics & related disorder"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 151.02,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 3502,
+  "brand": "Salmolin",
+  "strength": "2 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Salbutamol",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Short-acting selective & β2-adrenoceptor stimulants"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 14.52,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "60 ml bottle"
+ },
+ {
+  "medex_id": 3596,
+  "brand": "Salmolin-L",
+  "strength": "1 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Levosalbutamol",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Short-acting selective & β2-adrenoceptor stimulants"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 30.1,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "60 ml bottle"
+ },
+ {
+  "medex_id": 3662,
+  "brand": "Thenglate",
+  "strength": "120 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Theophylline",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Bronchodilator",
+   "Theophylline & related drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 31.04,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 3722,
+  "brand": "Ketifen",
+  "strength": "1 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Ketotifen Fumarate",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Cromoglycate & related drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 75,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 4006,
+  "brand": "A-Cof",
+  "strength": "(10 mg+30 mg+1.25 mg)/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Dextromethorphan + Pseudoephedrine + Triprolidine",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Combined cough suppressants"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 100,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 4074,
+  "brand": "X-Cold",
+  "strength": "15 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Ambroxol Hydrochloride",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Cough expectorants & mucolytics"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 48,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 4139,
+  "brand": "Cofrid",
+  "strength": "(200 mg+15 mg+15 mg)/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Guaifenesin + Dextromethorphan + Levomenthol",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Combined cough expectorants",
+   "Combined cough suppressants"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 85,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 4712,
+  "brand": "Nutramid",
+  "strength": "5 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Metoclopramide Hydrochloride",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Anti-emetic drugs",
+   "Prokinetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 10.68,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "60 ml bottle"
+ },
+ {
+  "medex_id": 1326,
+  "brand": "Dirin",
+  "strength": "10 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Dicycloverine Hydrochloride",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Anticholinergics (antimuscarinics)/ Anti-spasmodics"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 40.13,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "50 ml bottle"
+ },
+ {
+  "medex_id": 3563,
+  "brand": "Lebrod",
+  "strength": "1 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Levosalbutamol",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Short-acting selective & β2-adrenoceptor stimulants"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 45.13,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 4082,
+  "brand": "Brolyt",
+  "strength": "4 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Bromhexine Hydrochloride",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Cough expectorants & mucolytics"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 40.13,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 557,
+  "brand": "Ambrotil",
+  "strength": "15 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Ambroxol Hydrochloride",
+  "manufacturer": "Amico Laboratories Ltd.",
+  "drug_classes": [
+   "Cough expectorants & mucolytics"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 35,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 3492,
+  "brand": "Salbutamol",
+  "strength": "2 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Salbutamol",
+  "manufacturer": "Amico Laboratories Ltd.",
+  "drug_classes": [
+   "Short-acting selective & β2-adrenoceptor stimulants"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 17,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 3990,
+  "brand": "Coldflu",
+  "strength": "10 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Dextromethorphan Hydrobromide",
+  "manufacturer": "Amico Laboratories Ltd.",
+  "drug_classes": [
+   "Cough suppressant"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 23,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 4019,
+  "brand": "Koftex-D",
+  "strength": "(10 mg+30 mg+1.25 mg)/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Dextromethorphan + Pseudoephedrine + Triprolidine",
+  "manufacturer": "Amico Laboratories Ltd.",
+  "drug_classes": [
+   "Combined cough suppressants"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 50,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 4098,
+  "brand": "Mucola",
+  "strength": "4 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Bromhexine Hydrochloride",
+  "manufacturer": "Amico Laboratories Ltd.",
+  "drug_classes": [
+   "Cough expectorants & mucolytics"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 25,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 4118,
+  "brand": "Carboten DS",
+  "strength": "250 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Carbocisteine",
+  "manufacturer": "Amico Laboratories Ltd.",
+  "drug_classes": [
+   "Cough expectorants & mucolytics"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 40,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 532,
+  "brand": "Acorex",
+  "strength": "15 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Ambroxol Hydrochloride",
+  "manufacturer": "Apex Pharma Ltd.",
+  "drug_classes": [
+   "Cough expectorants & mucolytics"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 46,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 3569,
+  "brand": "Lesal",
+  "strength": "1 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Levosalbutamol",
+  "manufacturer": "Apex Pharma Ltd.",
+  "drug_classes": [
+   "Short-acting selective & β2-adrenoceptor stimulants"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 32,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "60 ml bottle"
+ },
+ {
+  "medex_id": 3521,
+  "brand": "Ventel",
+  "strength": "2 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Salbutamol",
+  "manufacturer": "Apollo Pharmaceutical Ltd.",
+  "drug_classes": [
+   "Short-acting selective & β2-adrenoceptor stimulants"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 22.75,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 3994,
+  "brand": "Exophan",
+  "strength": "10 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Dextromethorphan Hydrobromide",
+  "manufacturer": "Apollo Pharmaceutical Ltd.",
+  "drug_classes": [
+   "Cough suppressant"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 38,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 4039,
+  "brand": "Bronchosil",
+  "strength": "15 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Ambroxol Hydrochloride",
+  "manufacturer": "Apollo Pharmaceutical Ltd.",
+  "drug_classes": [
+   "Cough expectorants & mucolytics"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 38,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 3742,
+  "brand": "Stafen",
+  "strength": "1 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Ketotifen Fumarate",
+  "manufacturer": "Aristopharma Ltd.",
+  "drug_classes": [
+   "Cromoglycate & related drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 75,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 4064,
+  "brand": "Nexol",
+  "strength": "15 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Ambroxol Hydrochloride",
+  "manufacturer": "Aristopharma Ltd.",
+  "drug_classes": [
+   "Cough expectorants & mucolytics"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 40,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 4095,
+  "brand": "Expecto",
+  "strength": "4 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Bromhexine Hydrochloride",
+  "manufacturer": "Aristopharma Ltd.",
+  "drug_classes": [
+   "Cough expectorants & mucolytics"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 40,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 3978,
+  "brand": "Bukof",
+  "strength": "7.5 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Butamirate Citrate",
+  "manufacturer": "Beacon Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Cough suppressant"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 100,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 3464,
+  "brand": "Bronkolax",
+  "strength": "2 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Salbutamol",
+  "manufacturer": "Beximco Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Short-acting selective & β2-adrenoceptor stimulants"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 23,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 3592,
+  "brand": "Respira",
+  "strength": "1 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Levosalbutamol",
+  "manufacturer": "Beximco Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Short-acting selective & β2-adrenoceptor stimulants"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 38,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 3746,
+  "brand": "Tofen",
+  "strength": "1 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Ketotifen Fumarate",
+  "manufacturer": "Beximco Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Cromoglycate & related drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 75,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 3993,
+  "brand": "Dextromethorphan",
+  "strength": "10 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Dextromethorphan Hydrobromide",
+  "manufacturer": "Beximco Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Cough suppressant"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 35,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 4058,
+  "brand": "Mucosol",
+  "strength": "15 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Ambroxol Hydrochloride",
+  "manufacturer": "Beximco Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Cough expectorants & mucolytics"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 40,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 3486,
+  "brand": "Salbu",
+  "strength": "2 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Salbutamol",
+  "manufacturer": "Biopharma Limited",
+  "drug_classes": [
+   "Short-acting selective & β2-adrenoceptor stimulants"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 23,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 3731,
+  "brand": "Ketorif",
+  "strength": "1 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Ketotifen Fumarate",
+  "manufacturer": "Biopharma Limited",
+  "drug_classes": [
+   "Cromoglycate & related drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 60,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 4028,
+  "brand": "Ambroxol",
+  "strength": "15 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Ambroxol Hydrochloride",
+  "manufacturer": "Biopharma Limited",
+  "drug_classes": [
+   "Cough expectorants & mucolytics"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 45,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 4105,
+  "brand": "Mucut",
+  "strength": "4 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Bromhexine Hydrochloride",
+  "manufacturer": "Biopharma Limited",
+  "drug_classes": [
+   "Cough expectorants & mucolytics"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 40,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 4063,
+  "brand": "Neobrox",
+  "strength": "15 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Ambroxol Hydrochloride",
+  "manufacturer": "Concord Pharmaceuticals Ltd.",
+  "drug_classes": [
+   "Cough expectorants & mucolytics"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 45,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 4049,
+  "brand": "Kufflin",
+  "strength": "15 mg/5 ml",
+  "dosage_form": "Syrup",
+  "generic": "Ambroxol Hydrochloride",
+  "manufacturer": "Desh Pharmaceuticals Ltd.",
+  "drug_classes": [
+   "Cough expectorants & mucolytics"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 40,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 333,
+  "brand": "Sintel",
+  "strength": "200 mg/5 ml",
+  "dosage_form": "Oral Suspension",
+  "generic": "Albendazole",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Anthelmintic"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 23,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "10 ml bottle"
+ },
+ {
+  "medex_id": 1650,
+  "brand": "Vave",
+  "strength": "5 mg/5 ml",
+  "dosage_form": "Oral Suspension",
+  "generic": "Domperidone Maleate",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Motility Stimulants",
+   "Motility stimulants/Dopamine antagonist",
+   "Prokinetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 35.11,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "60 ml bottle"
+ },
+ {
+  "medex_id": 298,
+  "brand": "Ben-A",
+  "strength": "200 mg/5 ml",
+  "dosage_form": "Oral Suspension",
+  "generic": "Albendazole",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Anthelmintic"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 23,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "10 ml bottle"
+ },
+ {
+  "medex_id": 1554,
+  "brand": "Dompi",
+  "strength": "5 mg/5 ml",
+  "dosage_form": "Oral Suspension",
+  "generic": "Domperidone Maleate",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Motility Stimulants",
+   "Motility stimulants/Dopamine antagonist",
+   "Prokinetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 40.13,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "60 ml bottle"
+ },
+ {
+  "medex_id": 335,
+  "brand": "Triben",
+  "strength": "200 mg/5 ml",
+  "dosage_form": "Oral Suspension",
+  "generic": "Albendazole",
+  "manufacturer": "Ambee Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Anthelmintic"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 16,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "10 ml bottle"
+ },
+ {
+  "medex_id": 1502,
+  "brand": "Adorex",
+  "strength": "5 mg/5 ml",
+  "dosage_form": "Oral Suspension",
+  "generic": "Domperidone Maleate",
+  "manufacturer": "Ambee Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Motility Stimulants",
+   "Motility stimulants/Dopamine antagonist",
+   "Prokinetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 28.1,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "60 ml bottle"
+ },
+ {
+  "medex_id": 345,
+  "brand": "Zoben",
+  "strength": "200 mg/5 ml",
+  "dosage_form": "Oral Suspension",
+  "generic": "Albendazole",
+  "manufacturer": "Amico Laboratories Ltd.",
+  "drug_classes": [
+   "Anthelmintic"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 18,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "10 ml bottle"
+ },
+ {
+  "medex_id": 1661,
+  "brand": "Xepadon",
+  "strength": "5 mg/5 ml",
+  "dosage_form": "Oral Suspension",
+  "generic": "Domperidone Maleate",
+  "manufacturer": "Amico Laboratories Ltd.",
+  "drug_classes": [
+   "Motility Stimulants",
+   "Motility stimulants/Dopamine antagonist",
+   "Prokinetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 25,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "60 ml bottle"
+ },
+ {
+  "medex_id": 1508,
+  "brand": "Apedom",
+  "strength": "5 mg/5 ml",
+  "dosage_form": "Oral Suspension",
+  "generic": "Domperidone Maleate",
+  "manufacturer": "Apollo Pharmaceutical Ltd.",
+  "drug_classes": [
+   "Motility Stimulants",
+   "Motility stimulants/Dopamine antagonist",
+   "Prokinetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 27,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "60 ml bottle"
+ },
+ {
+  "medex_id": 1510,
+  "brand": "Apuldon",
+  "strength": "5 mg/5 ml",
+  "dosage_form": "Oral Suspension",
+  "generic": "Domperidone Maleate",
+  "manufacturer": "Aristopharma Ltd.",
+  "drug_classes": [
+   "Motility Stimulants",
+   "Motility stimulants/Dopamine antagonist",
+   "Prokinetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 35,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "60 ml bottle"
+ },
+ {
+  "medex_id": 1529,
+  "brand": "Deflux",
+  "strength": "5 mg/5 ml",
+  "dosage_form": "Oral Suspension",
+  "generic": "Domperidone Maleate",
+  "manufacturer": "Beximco Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Motility Stimulants",
+   "Motility stimulants/Dopamine antagonist",
+   "Prokinetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 50,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 295,
+  "brand": "Azole",
+  "strength": "200 mg/5 ml",
+  "dosage_form": "Oral Suspension",
+  "generic": "Albendazole",
+  "manufacturer": "Biopharma Limited",
+  "drug_classes": [
+   "Anthelmintic"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 20,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "10 ml bottle"
+ },
+ {
+  "medex_id": 1584,
+  "brand": "Esogut",
+  "strength": "5 mg/5 ml",
+  "dosage_form": "Oral Suspension",
+  "generic": "Domperidone Maleate",
+  "manufacturer": "Biopharma Limited",
+  "drug_classes": [
+   "Motility Stimulants",
+   "Motility stimulants/Dopamine antagonist",
+   "Prokinetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 32,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "60 ml bottle"
+ },
+ {
+  "medex_id": 1516,
+  "brand": "Avomit",
+  "strength": "5 mg/5 ml",
+  "dosage_form": "Oral Suspension",
+  "generic": "Domperidone Maleate",
+  "manufacturer": "Chemist Laboratories Ltd.",
+  "drug_classes": [
+   "Motility Stimulants",
+   "Motility stimulants/Dopamine antagonist",
+   "Prokinetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 40,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "60 ml bottle"
+ },
+ {
+  "medex_id": 1563,
+  "brand": "Dopagut",
+  "strength": "5 mg/5 ml",
+  "dosage_form": "Oral Suspension",
+  "generic": "Domperidone Maleate",
+  "manufacturer": "Concord Pharmaceuticals Ltd.",
+  "drug_classes": [
+   "Motility Stimulants",
+   "Motility stimulants/Dopamine antagonist",
+   "Prokinetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 35,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "60 ml bottle"
+ },
+ {
+  "medex_id": 1629,
+  "brand": "Paridon",
+  "strength": "5 mg/5 ml",
+  "dosage_form": "Oral Suspension",
+  "generic": "Domperidone Maleate",
+  "manufacturer": "Drug International Ltd.",
+  "drug_classes": [
+   "Motility Stimulants",
+   "Motility stimulants/Dopamine antagonist",
+   "Prokinetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 38,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 255,
+  "brand": "Alben",
+  "strength": "200 mg/5 ml",
+  "dosage_form": "Oral Suspension",
+  "generic": "Albendazole",
+  "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+  "drug_classes": [
+   "Anthelmintic"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 23,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "10 ml bottle"
+ },
+ {
+  "medex_id": 1643,
+  "brand": "Ridon",
+  "strength": "5 mg/5 ml",
+  "dosage_form": "Oral Suspension",
+  "generic": "Domperidone Maleate",
+  "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+  "drug_classes": [
+   "Motility Stimulants",
+   "Motility stimulants/Dopamine antagonist",
+   "Prokinetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 35,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "60 ml bottle"
+ },
+ {
+  "medex_id": 1537,
+  "brand": "Domilin",
+  "strength": "5 mg/5 ml",
+  "dosage_form": "Oral Suspension",
+  "generic": "Domperidone Maleate",
+  "manufacturer": "General Pharmaceuticals Ltd.",
+  "drug_classes": [
+   "Motility Stimulants",
+   "Motility stimulants/Dopamine antagonist",
+   "Prokinetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 50,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 1636,
+  "brand": "Perion",
+  "strength": "5 mg/5 ml",
+  "dosage_form": "Oral Suspension",
+  "generic": "Domperidone Maleate",
+  "manufacturer": "Globe Pharmaceuticals Ltd.",
+  "drug_classes": [
+   "Motility Stimulants",
+   "Motility stimulants/Dopamine antagonist",
+   "Prokinetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 33,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "60 ml bottle"
+ },
+ {
+  "medex_id": 1633,
+  "brand": "Peri",
+  "strength": "5 mg/5 ml",
+  "dosage_form": "Oral Suspension",
+  "generic": "Domperidone Maleate",
+  "manufacturer": "Hudson Pharmaceuticals Ltd.",
+  "drug_classes": [
+   "Motility Stimulants",
+   "Motility stimulants/Dopamine antagonist",
+   "Prokinetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 35,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 313,
+  "brand": "Estazol",
+  "strength": "200 mg/5 ml",
+  "dosage_form": "Oral Suspension",
+  "generic": "Albendazole",
+  "manufacturer": "The IBN SINA Pharmaceutical PLC.",
+  "drug_classes": [
+   "Anthelmintic"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 20,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "10 ml bottle"
+ },
+ {
+  "medex_id": 496,
+  "brand": "Antanil Plus",
+  "strength": "(200 mg+400 mg+30 mg)/5 ml",
+  "dosage_form": "Oral Suspension",
+  "generic": "Aluminium Hydroxide + Magnesium Hydroxide + Simethicone",
+  "manufacturer": "The IBN SINA Pharmaceutical PLC.",
+  "drug_classes": [
+   "Antacids"
+  ],
+  "category": "otc",
+  "base_uom": "Bottle",
+  "unit_price": 75,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "200 ml bottle"
+ },
+ {
+  "medex_id": 1561,
+  "brand": "Dopadon",
+  "strength": "5 mg/5 ml",
+  "dosage_form": "Oral Suspension",
+  "generic": "Domperidone Maleate",
+  "manufacturer": "The IBN SINA Pharmaceutical PLC.",
+  "drug_classes": [
+   "Motility Stimulants",
+   "Motility stimulants/Dopamine antagonist",
+   "Prokinetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 36,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "60 ml bottle"
+ },
+ {
+  "medex_id": 1598,
+  "brand": "Loval",
+  "strength": "5 mg/5 ml",
+  "dosage_form": "Oral Suspension",
+  "generic": "Domperidone Maleate",
+  "manufacturer": "Jayson Pharmaceutical Ltd.",
+  "drug_classes": [
+   "Motility Stimulants",
+   "Motility stimulants/Dopamine antagonist",
+   "Prokinetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 28.19,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "60 ml bottle"
+ },
+ {
+  "medex_id": 2297,
+  "brand": "Diar",
+  "strength": "100 mg/5 ml",
+  "dosage_form": "Powder for Suspension",
+  "generic": "Nitazoxanide",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Anti-diarrhoeal antiprotozoal"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 35.24,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "30 ml bottle"
+ },
+ {
+  "medex_id": 6292,
+  "brand": "Fluclox",
+  "strength": "125 mg/5 ml",
+  "dosage_form": "Powder for Suspension",
+  "generic": "Flucloxacillin Sodium",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Narrow spectrum penicillin"
+  ],
+  "category": "antibiotic",
+  "base_uom": "Bottle",
+  "unit_price": 95,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 6293,
+  "brand": "Fluclox DS",
+  "strength": "250 mg/5 ml",
+  "dosage_form": "Powder for Suspension",
+  "generic": "Flucloxacillin Sodium",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Narrow spectrum penicillin"
+  ],
+  "category": "antibiotic",
+  "base_uom": "Bottle",
+  "unit_price": 135,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 6212,
+  "brand": "A-Flox",
+  "strength": "125 mg/5 ml",
+  "dosage_form": "Powder for Suspension",
+  "generic": "Flucloxacillin Sodium",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Narrow spectrum penicillin"
+  ],
+  "category": "antibiotic",
+  "base_uom": "Bottle",
+  "unit_price": 80,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 2287,
+  "brand": "Adnix",
+  "strength": "100 mg/5 ml",
+  "dosage_form": "Powder for Suspension",
+  "generic": "Nitazoxanide",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Anti-diarrhoeal antiprotozoal"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 35.11,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "30 ml bottle"
+ },
+ {
+  "medex_id": 6337,
+  "brand": "Fluxin",
+  "strength": "125 mg/5 ml",
+  "dosage_form": "Powder for Suspension",
+  "generic": "Flucloxacillin Sodium",
+  "manufacturer": "Ambee Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Narrow spectrum penicillin"
+  ],
+  "category": "antibiotic",
+  "base_uom": "Bottle",
+  "unit_price": 58.88,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 2322,
+  "brand": "Nitoxin",
+  "strength": "100 mg/5 ml",
+  "dosage_form": "Powder for Suspension",
+  "generic": "Nitazoxanide",
+  "manufacturer": "Aristopharma Ltd.",
+  "drug_classes": [
+   "Anti-diarrhoeal antiprotozoal"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 36,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "30 ml bottle"
+ },
+ {
+  "medex_id": 6279,
+  "brand": "Fluc",
+  "strength": "125 mg/5 ml",
+  "dosage_form": "Powder for Suspension",
+  "generic": "Flucloxacillin Sodium",
+  "manufacturer": "Astra Biopharmaceuticals Ltd.",
+  "drug_classes": [
+   "Narrow spectrum penicillin"
+  ],
+  "category": "antibiotic",
+  "base_uom": "Bottle",
+  "unit_price": 60,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 932,
+  "brand": "Tyclav",
+  "strength": "(125 mg+31.25 mg)/5 ml",
+  "dosage_form": "Powder for Suspension",
+  "generic": "Amoxicillin + Clavulanic Acid",
+  "manufacturer": "Beximco Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Broad spectrum penicillins"
+  ],
+  "category": "antibiotic",
+  "base_uom": "Bottle",
+  "unit_price": 220,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 938,
+  "brand": "Tyclav BID",
+  "strength": "(400 mg+57.50 mg)/5 ml",
+  "dosage_form": "Powder for Suspension",
+  "generic": "Amoxicillin + Clavulanic Acid",
+  "manufacturer": "Beximco Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Broad spectrum penicillins"
+  ],
+  "category": "antibiotic",
+  "base_uom": "Bottle",
+  "unit_price": 230,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "50 ml bottle"
+ },
+ {
+  "medex_id": 2314,
+  "brand": "Nitaxide",
+  "strength": "100 mg/5 ml",
+  "dosage_form": "Powder for Suspension",
+  "generic": "Nitazoxanide",
+  "manufacturer": "Beximco Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Anti-diarrhoeal antiprotozoal"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 35,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "30 ml bottle"
+ },
+ {
+  "medex_id": 6273,
+  "brand": "Flubex",
+  "strength": "125 mg/5 ml",
+  "dosage_form": "Powder for Suspension",
+  "generic": "Flucloxacillin Sodium",
+  "manufacturer": "Beximco Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Narrow spectrum penicillin"
+  ],
+  "category": "antibiotic",
+  "base_uom": "Bottle",
+  "unit_price": 60,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 2293,
+  "brand": "Atinid",
+  "strength": "100 mg/5 ml",
+  "dosage_form": "Powder for Suspension",
+  "generic": "Nitazoxanide",
+  "manufacturer": "Biopharma Limited",
+  "drug_classes": [
+   "Anti-diarrhoeal antiprotozoal"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 35.12,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "30 ml bottle"
+ },
+ {
+  "medex_id": 6127,
+  "brand": "Biopen VK",
+  "strength": "125 mg/5 ml",
+  "dosage_form": "Powder for Suspension",
+  "generic": "Phenoxymethyl Penicillin [Penicillin V]",
+  "manufacturer": "Biopharma Limited",
+  "drug_classes": [
+   "Narrow spectrum penicillin"
+  ],
+  "category": "antibiotic",
+  "base_uom": "Bottle",
+  "unit_price": 35,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 6177,
+  "brand": "Bpclox",
+  "strength": "125 mg/5 ml",
+  "dosage_form": "Powder for Suspension",
+  "generic": "Cloxacillin Sodium",
+  "manufacturer": "Bristol Pharmaceuticals Ltd.",
+  "drug_classes": [
+   "Narrow spectrum penicillin"
+  ],
+  "category": "antibiotic",
+  "base_uom": "Bottle",
+  "unit_price": 44,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 6252,
+  "brand": "Flac",
+  "strength": "125 mg/5 ml",
+  "dosage_form": "Powder for Suspension",
+  "generic": "Flucloxacillin Sodium",
+  "manufacturer": "Bristol Pharmaceuticals Ltd.",
+  "drug_classes": [
+   "Narrow spectrum penicillin"
+  ],
+  "category": "antibiotic",
+  "base_uom": "Bottle",
+  "unit_price": 50,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 6141,
+  "brand": "Ora-K",
+  "strength": "125 mg/5 ml",
+  "dosage_form": "Powder for Suspension",
+  "generic": "Phenoxymethyl Penicillin [Penicillin V]",
+  "manufacturer": "Desh Pharmaceuticals Ltd.",
+  "drug_classes": [
+   "Narrow spectrum penicillin"
+  ],
+  "category": "antibiotic",
+  "base_uom": "Bottle",
+  "unit_price": 18,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "50 ml bottle"
+ },
+ {
+  "medex_id": 900,
+  "brand": "Demoxiclave",
+  "strength": "(125 mg+31.25 mg)/5 ml",
+  "dosage_form": "Powder for Suspension",
+  "generic": "Amoxicillin + Clavulanic Acid",
+  "manufacturer": "Drug International Ltd.",
+  "drug_classes": [
+   "Broad spectrum penicillins"
+  ],
+  "category": "antibiotic",
+  "base_uom": "Bottle",
+  "unit_price": 200,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 901,
+  "brand": "Demoxiclave Forte",
+  "strength": "(400 mg+57.50 mg)/5 ml",
+  "dosage_form": "Powder for Suspension",
+  "generic": "Amoxicillin + Clavulanic Acid",
+  "manufacturer": "Drug International Ltd.",
+  "drug_classes": [
+   "Broad spectrum penicillins"
+  ],
+  "category": "antibiotic",
+  "base_uom": "Bottle",
+  "unit_price": 100,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "35 ml bottle"
+ },
+ {
+  "medex_id": 2309,
+  "brand": "Nitanid",
+  "strength": "100 mg/5 ml",
+  "dosage_form": "Powder for Suspension",
+  "generic": "Nitazoxanide",
+  "manufacturer": "Drug International Ltd.",
+  "drug_classes": [
+   "Anti-diarrhoeal antiprotozoal"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 50.2,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "60 ml bottle"
+ },
+ {
+  "medex_id": 4754,
+  "brand": "Osetron",
+  "strength": "4 mg/5 ml",
+  "dosage_form": "Oral Solution",
+  "generic": "Ondansetron",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Anti-emetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 50,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "50 ml bottle"
+ },
+ {
+  "medex_id": 5841,
+  "brand": "Solone",
+  "strength": "5 mg/5 ml",
+  "dosage_form": "Oral Solution",
+  "generic": "Prednisolone",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Glucocorticoids"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 65,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "50 ml bottle"
+ },
+ {
+  "medex_id": 2408,
+  "brand": "Tulos",
+  "strength": "3.35 gm/5 ml",
+  "dosage_form": "Oral Solution",
+  "generic": "Lactulose",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Osmotic purgatives"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 140,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 4756,
+  "brand": "Periset",
+  "strength": "4 mg/5 ml",
+  "dosage_form": "Oral Solution",
+  "generic": "Ondansetron",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Anti-emetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 45,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "50 ml bottle"
+ },
+ {
+  "medex_id": 2393,
+  "brand": "Leaxe",
+  "strength": "3.35 gm/5 ml",
+  "dosage_form": "Oral Solution",
+  "generic": "Lactulose",
+  "manufacturer": "Alco Pharma Ltd.",
+  "drug_classes": [
+   "Osmotic purgatives"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 140.42,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 2396,
+  "brand": "Loctoz",
+  "strength": "3.35 gm/5 ml",
+  "dosage_form": "Oral Solution",
+  "generic": "Lactulose",
+  "manufacturer": "Amico Laboratories Ltd.",
+  "drug_classes": [
+   "Osmotic purgatives"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 100,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 4658,
+  "brand": "Histin",
+  "strength": "5 mg/5 ml",
+  "dosage_form": "Oral Solution",
+  "generic": "Promethazine Hydrochloride",
+  "manufacturer": "Apollo Pharmaceutical Ltd.",
+  "drug_classes": [
+   "Anti-emetic drugs",
+   "Miscellaneous sedatives & hypnotics"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 15,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 2377,
+  "brand": "Avolac",
+  "strength": "3.35 gm/5 ml",
+  "dosage_form": "Oral Solution",
+  "generic": "Lactulose",
+  "manufacturer": "Aristopharma Ltd.",
+  "drug_classes": [
+   "Osmotic purgatives"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 200,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 5801,
+  "brand": "Cortisol",
+  "strength": "5 mg/5 ml",
+  "dosage_form": "Oral Solution",
+  "generic": "Prednisolone",
+  "manufacturer": "Aristopharma Ltd.",
+  "drug_classes": [
+   "Glucocorticoids"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 65,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "50 ml bottle"
+ },
+ {
+  "medex_id": 2404,
+  "brand": "Serelose",
+  "strength": "3.35 gm/5 ml",
+  "dosage_form": "Oral Solution",
+  "generic": "Lactulose",
+  "manufacturer": "Beximco Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Osmotic purgatives"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 130,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 2389,
+  "brand": "Lactu",
+  "strength": "3.35 gm/5 ml",
+  "dosage_form": "Oral Solution",
+  "generic": "Lactulose",
+  "manufacturer": "Biopharma Limited",
+  "drug_classes": [
+   "Osmotic purgatives"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 154,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 2380,
+  "brand": "Dlac",
+  "strength": "3.35 gm/5 ml",
+  "dosage_form": "Oral Solution",
+  "generic": "Lactulose",
+  "manufacturer": "Drug International Ltd.",
+  "drug_classes": [
+   "Osmotic purgatives"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 70,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "50 ml bottle"
+ },
+ {
+  "medex_id": 4749,
+  "brand": "Ondason",
+  "strength": "4 mg/5 ml",
+  "dosage_form": "Oral Solution",
+  "generic": "Ondansetron",
+  "manufacturer": "Drug International Ltd.",
+  "drug_classes": [
+   "Anti-emetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 45,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "50 ml bottle"
+ },
+ {
+  "medex_id": 2407,
+  "brand": "Tulac",
+  "strength": "3.35 gm/5 ml",
+  "dosage_form": "Oral Solution",
+  "generic": "Lactulose",
+  "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+  "drug_classes": [
+   "Osmotic purgatives"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 140,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 ml bottle"
+ },
+ {
+  "medex_id": 3613,
+  "brand": "Dilator",
+  "strength": "5 mg/5 ml",
+  "dosage_form": "Oral Solution",
+  "generic": "Bambuterol Hydrochloride",
+  "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+  "drug_classes": [
+   "Short-acting selective & β2-adrenoceptor stimulants"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 35,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "60 ml bottle"
+ },
+ {
+  "medex_id": 577,
+  "brand": "Kacin",
+  "strength": "100 mg/2 ml",
+  "dosage_form": "IM/IV Injection",
+  "generic": "Amikacin",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Aminoglycosides"
+  ],
+  "category": "antibiotic",
+  "base_uom": "Bottle",
+  "unit_price": 20,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "2 ml ampoule"
+ },
+ {
+  "medex_id": 578,
+  "brand": "Kacin",
+  "strength": "500 mg/2 ml",
+  "dosage_form": "IM/IV Injection",
+  "generic": "Amikacin",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Aminoglycosides"
+  ],
+  "category": "antibiotic",
+  "base_uom": "Bottle",
+  "unit_price": 60,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "2 ml ampoule"
+ },
+ {
+  "medex_id": 1476,
+  "brand": "Tynium",
+  "strength": "5 mg/2 ml",
+  "dosage_form": "IM/IV Injection",
+  "generic": "Tiemonium Methylsulfate",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Anticholinergics"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 22,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "2 ml ampoule"
+ },
+ {
+  "medex_id": 1971,
+  "brand": "Xeldrin",
+  "strength": "40 mg/vial",
+  "dosage_form": "IV Injection",
+  "generic": "Omeprazole",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 90,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "40 mg vial"
+ },
+ {
+  "medex_id": 5785,
+  "brand": "Hison",
+  "strength": "100 mg/2 ml",
+  "dosage_form": "IM/IV Injection",
+  "generic": "Hydrocortisone",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Glucocorticoids"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 50.34,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 mg vial"
+ },
+ {
+  "medex_id": 6294,
+  "brand": "Fluclox",
+  "strength": "250 mg/vial",
+  "dosage_form": "IM/IV Injection",
+  "generic": "Flucloxacillin Sodium",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Narrow spectrum penicillin"
+  ],
+  "category": "antibiotic",
+  "base_uom": "Pcs",
+  "unit_price": 55,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "250 mg vial"
+ },
+ {
+  "medex_id": 6295,
+  "brand": "Fluclox",
+  "strength": "500 mg/vial",
+  "dosage_form": "IM/IV Injection",
+  "generic": "Flucloxacillin Sodium",
+  "manufacturer": "Advanced Chemical Industries PLC.",
+  "drug_classes": [
+   "Narrow spectrum penicillin"
+  ],
+  "category": "antibiotic",
+  "base_uom": "Pcs",
+  "unit_price": 60,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "500 mg vial"
+ },
+ {
+  "medex_id": 1926,
+  "brand": "PPI",
+  "strength": "40 mg/vial",
+  "dosage_form": "IV Injection",
+  "generic": "Omeprazole",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 90,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "40 mg vial"
+ },
+ {
+  "medex_id": 2075,
+  "brand": "Maxima",
+  "strength": "40 mg/vial",
+  "dosage_form": "IV Injection",
+  "generic": "Esomeprazole",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 90.27,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "40 mg vial"
+ },
+ {
+  "medex_id": 2232,
+  "brand": "Protocid",
+  "strength": "40 mg/vial",
+  "dosage_form": "IV Injection",
+  "generic": "Pantoprazole Sodium",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 90,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "40 mg vial"
+ },
+ {
+  "medex_id": 3324,
+  "brand": "Tracid",
+  "strength": "500 mg/5 ml",
+  "dosage_form": "IM/IV Injection",
+  "generic": "Tranexamic Acid",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Anti-fibrinolytic drugs",
+   "Haemostatic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 65,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "5 ml ampoule"
+ },
+ {
+  "medex_id": 5777,
+  "brand": "Steron",
+  "strength": "5 mg/ml",
+  "dosage_form": "IM/IV Injection",
+  "generic": "Dexamethasone",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 22.07,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "1 ml ampoule"
+ },
+ {
+  "medex_id": 6214,
+  "brand": "A-Flox",
+  "strength": "500 mg/vial",
+  "dosage_form": "IM/IV Injection",
+  "generic": "Flucloxacillin Sodium",
+  "manufacturer": "ACME Laboratories Ltd.",
+  "drug_classes": [
+   "Narrow spectrum penicillin"
+  ],
+  "category": "antibiotic",
+  "base_uom": "Pcs",
+  "unit_price": 55,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "500 mg vial"
+ },
+ {
+  "medex_id": 596,
+  "brand": "Aminophylline",
+  "strength": "125 mg/5 ml",
+  "dosage_form": "IV Injection",
+  "generic": "Aminophylline",
+  "manufacturer": "Ambee Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Bronchodilator",
+   "Methyl xanthine derivatives",
+   "Respiratory stimulants: analeptics",
+   "Theophylline & related drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 5.46,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "5 ml ampoule"
+ },
+ {
+  "medex_id": 1391,
+  "brand": "No-Spa",
+  "strength": "40 mg/2 ml",
+  "dosage_form": "Injection",
+  "generic": "Drotaverine Hydrochloride",
+  "manufacturer": "Ambee Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Anticholinergics"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 7.98,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "2 ml ampoule"
+ },
+ {
+  "medex_id": 1491,
+  "brand": "Visnor",
+  "strength": "5 mg/2 ml",
+  "dosage_form": "IM/IV Injection",
+  "generic": "Tiemonium Methylsulfate",
+  "manufacturer": "Apex Pharma Ltd.",
+  "drug_classes": [
+   "Anticholinergics"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 15,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "2 ml ampoule"
+ },
+ {
+  "medex_id": 1478,
+  "brand": "Veralgin",
+  "strength": "5 mg/2 ml",
+  "dosage_form": "IM/IV Injection",
+  "generic": "Tiemonium Methylsulfate",
+  "manufacturer": "Aristopharma Ltd.",
+  "drug_classes": [
+   "Anticholinergics"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 25,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "2 ml ampoule"
+ },
+ {
+  "medex_id": 1866,
+  "brand": "Omep",
+  "strength": "40 mg/vial",
+  "dosage_form": "IV Injection",
+  "generic": "Omeprazole",
+  "manufacturer": "Aristopharma Ltd.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 80,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "40 mg vial"
+ },
+ {
+  "medex_id": 1994,
+  "brand": "Emep",
+  "strength": "40 mg/vial",
+  "dosage_form": "IV Injection",
+  "generic": "Esomeprazole",
+  "manufacturer": "Aristopharma Ltd.",
+  "drug_classes": [],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 90,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "40 mg vial"
+ },
+ {
+  "medex_id": 2239,
+  "brand": "Proton-P",
+  "strength": "40 mg/vial",
+  "dosage_form": "IV Injection",
+  "generic": "Pantoprazole Sodium",
+  "manufacturer": "Aristopharma Ltd.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 80,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "40 mg vial"
+ },
+ {
+  "medex_id": 3208,
+  "brand": "Intravas",
+  "strength": "4000 Anti-Xa IU/0.4 ml",
+  "dosage_form": "SC Injection",
+  "generic": "Enoxaparin Sodium",
+  "manufacturer": "Aristopharma Ltd.",
+  "drug_classes": [
+   "Parenteral anti-coagulants"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 400,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "0.4 ml pre-filled syringe"
+ },
+ {
+  "medex_id": 3209,
+  "brand": "Intravas",
+  "strength": "6000 Anti-Xa IU/0.6 ml",
+  "dosage_form": "SC Injection",
+  "generic": "Enoxaparin Sodium",
+  "manufacturer": "Aristopharma Ltd.",
+  "drug_classes": [
+   "Parenteral anti-coagulants"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 600,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "0.6 ml pre-filled syringe"
+ },
+ {
+  "medex_id": 3210,
+  "brand": "Intravas",
+  "strength": "8000 Anti-Xa IU/0.8 ml",
+  "dosage_form": "SC Injection",
+  "generic": "Enoxaparin Sodium",
+  "manufacturer": "Aristopharma Ltd.",
+  "drug_classes": [
+   "Parenteral anti-coagulants"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 650,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "0.8 ml pre-filled syringe"
+ },
+ {
+  "medex_id": 5781,
+  "brand": "Cortef",
+  "strength": "100 mg/2 ml",
+  "dosage_form": "IM/IV Injection",
+  "generic": "Hydrocortisone",
+  "manufacturer": "Aristopharma Ltd.",
+  "drug_classes": [
+   "Glucocorticoids"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 55,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "100 mg vial"
+ },
+ {
+  "medex_id": 110,
+  "brand": "Fluroxan",
+  "strength": "25 mg/ml",
+  "dosage_form": "IV Injection or Infusion",
+  "generic": "Fluorouracil",
+  "manufacturer": "Beacon Pharmaceuticals PLC.",
+  "drug_classes": [],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 60,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "250 mg vial"
+ },
+ {
+  "medex_id": 1974,
+  "brand": "Xelopes",
+  "strength": "40 mg/vial",
+  "dosage_form": "IV Injection",
+  "generic": "Omeprazole",
+  "manufacturer": "Beacon Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 90.27,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "40 mg vial"
+ },
+ {
+  "medex_id": 3207,
+  "brand": "Eparin",
+  "strength": "6000 Anti-Xa IU/0.6 ml",
+  "dosage_form": "SC Injection",
+  "generic": "Enoxaparin Sodium",
+  "manufacturer": "Beacon Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Parenteral anti-coagulants"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 576,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "0.6 ml pre-filled syringe"
+ },
+ {
+  "medex_id": 4774,
+  "brand": "Paloxi",
+  "strength": "0.075 mg/1.5 ml",
+  "dosage_form": "IV Injection",
+  "generic": "Palonosetron",
+  "manufacturer": "Beacon Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Anti-emetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 75.23,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "1.5 ml ampoule"
+ },
+ {
+  "medex_id": 4775,
+  "brand": "Paloxi",
+  "strength": "0.25 mg/5 ml",
+  "dosage_form": "IV Injection",
+  "generic": "Palonosetron",
+  "manufacturer": "Beacon Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Anti-emetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 100.3,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "5 ml ampoule"
+ },
+ {
+  "medex_id": 934,
+  "brand": "Tyclav",
+  "strength": "(1 gm+200 mg)/20 ml",
+  "dosage_form": "IV Injection",
+  "generic": "Amoxicillin + Clavulanic Acid",
+  "manufacturer": "Beximco Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Broad spectrum penicillins"
+  ],
+  "category": "antibiotic",
+  "base_uom": "Pcs",
+  "unit_price": 300,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "1.2 gm vial"
+ },
+ {
+  "medex_id": 1945,
+  "brand": "Proceptin",
+  "strength": "40 mg/vial",
+  "dosage_form": "IV Injection",
+  "generic": "Omeprazole",
+  "manufacturer": "Beximco Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 100,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "40 mg vial"
+ },
+ {
+  "medex_id": 2184,
+  "brand": "Pantobex",
+  "strength": "40 mg/vial",
+  "dosage_form": "IV Injection",
+  "generic": "Pantoprazole Sodium",
+  "manufacturer": "Beximco Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Proton Pump Inhibitor"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 110,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "40 mg vial"
+ },
+ {
+  "medex_id": 3193,
+  "brand": "Cleven",
+  "strength": "2000 Anti-Xa IU/0.2 ml",
+  "dosage_form": "SC Injection",
+  "generic": "Enoxaparin Sodium",
+  "manufacturer": "Beximco Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Parenteral anti-coagulants"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 250,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "0.2 ml pre-filled syringe"
+ },
+ {
+  "medex_id": 3194,
+  "brand": "Cleven",
+  "strength": "4000 Anti-Xa IU/0.4 ml",
+  "dosage_form": "SC Injection",
+  "generic": "Enoxaparin Sodium",
+  "manufacturer": "Beximco Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Parenteral anti-coagulants"
+  ],
+  "category": "prescription",
+  "base_uom": "Bottle",
+  "unit_price": 450,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "0.4 ml pre-filled syringe"
+ },
+ {
+  "medex_id": 122,
+  "brand": "Novirax",
+  "strength": "5% w/w",
+  "dosage_form": "Cream",
+  "generic": "Acyclovir",
+  "manufacturer": "Drug International Ltd.",
+  "drug_classes": [
+   "Topical Antiviral preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Tube",
+  "unit_price": 40.15,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "5 gm tube"
+ },
+ {
+  "medex_id": 168,
+  "brand": "Aclene",
+  "strength": "0.1%",
+  "dosage_form": "Cream",
+  "generic": "Adapalene",
+  "manufacturer": "Drug International Ltd.",
+  "drug_classes": [
+   "Topical retinoid and related preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Tube",
+  "unit_price": 60.2,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "10 gm tube"
+ },
+ {
+  "medex_id": 119,
+  "brand": "Virux-HC",
+  "strength": "5%+1%",
+  "dosage_form": "Cream",
+  "generic": "Acyclovir + Hydrocortisone",
+  "manufacturer": "Square Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Hydrocortisone & Combined preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Tube",
+  "unit_price": 70,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "10 gm tube"
+ },
+ {
+  "medex_id": 172,
+  "brand": "Fona",
+  "strength": "0.1%",
+  "dosage_form": "Cream",
+  "generic": "Adapalene",
+  "manufacturer": "Square Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Topical retinoid and related preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Tube",
+  "unit_price": 60.4,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "10 gm tube"
+ },
+ {
+  "medex_id": 169,
+  "brand": "Adapel",
+  "strength": "0.1%",
+  "dosage_form": "Cream",
+  "generic": "Adapalene",
+  "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+  "drug_classes": [
+   "Topical retinoid and related preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Tube",
+  "unit_price": 60,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "10 gm tube"
+ },
+ {
+  "medex_id": 123,
+  "brand": "Simplovir",
+  "strength": "5% w/w",
+  "dosage_form": "Cream",
+  "generic": "Acyclovir",
+  "manufacturer": "Incepta Pharmaceuticals Ltd.",
+  "drug_classes": [
+   "Topical Antiviral preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Tube",
+  "unit_price": 40,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "5 gm tube"
+ },
+ {
+  "medex_id": 171,
+  "brand": "Apalene",
+  "strength": "0.1%",
+  "dosage_form": "Cream",
+  "generic": "Adapalene",
+  "manufacturer": "Incepta Pharmaceuticals Ltd.",
+  "drug_classes": [
+   "Topical retinoid and related preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Tube",
+  "unit_price": 60,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "10 gm tube"
+ },
+ {
+  "medex_id": 4452,
+  "brand": "Doxiderm",
+  "strength": "5%",
+  "dosage_form": "Cream",
+  "generic": "Doxepin",
+  "manufacturer": "Incepta Pharmaceuticals Ltd.",
+  "drug_classes": [
+   "Local Antipruritic"
+  ],
+  "category": "prescription",
+  "base_uom": "Tube",
+  "unit_price": 120,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "30 gm tube"
+ },
+ {
+  "medex_id": 367,
+  "brand": "Curex",
+  "strength": "10%",
+  "dosage_form": "Cream",
+  "generic": "Crotamiton",
+  "manufacturer": "Kumudini Pharma Ltd.",
+  "drug_classes": [
+   "Local Antipruritic",
+   "Parasiticidal preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Tube",
+  "unit_price": 30,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "10 gm tube"
+ },
+ {
+  "medex_id": 365,
+  "brand": "Crodex",
+  "strength": "10%",
+  "dosage_form": "Cream",
+  "generic": "Crotamiton",
+  "manufacturer": "Gaco Pharmaceuticals Ltd.",
+  "drug_classes": [
+   "Local Antipruritic",
+   "Parasiticidal preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Tube",
+  "unit_price": 60.18,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "20 gm tube"
+ },
+ {
+  "medex_id": 3895,
+  "brand": "Aristocort",
+  "strength": "0.1%",
+  "dosage_form": "Ointment",
+  "generic": "Triamcinolone Acetonide",
+  "manufacturer": "Aristopharma Ltd.",
+  "drug_classes": [
+   "Corticosteroid",
+   "Glucocorticoids",
+   "Triamcinolone & Combined preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Tube",
+  "unit_price": 25,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "10 gm tube"
+ },
+ {
+  "medex_id": 2426,
+  "brand": "Anustat",
+  "strength": "(5 mg+5 mg+10 mg+10 mg)/gm",
+  "dosage_form": "Ointment",
+  "generic": "Cinchocaine + Hydrocortisone + Neomycin + Esculin",
+  "manufacturer": "Beximco Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Compound steroidal preparations",
+   "Drugs used in Ano-rectal region"
+  ],
+  "category": "prescription",
+  "base_uom": "Tube",
+  "unit_price": 80,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "15 gm tube"
+ },
+ {
+  "medex_id": 2429,
+  "brand": "Erian",
+  "strength": "(5 mg+5 mg+10.5 mg+10 mg)/gm",
+  "dosage_form": "Ointment",
+  "generic": "Cinchocaine + Hydrocortisone + Framycetin + Esculin",
+  "manufacturer": "Square Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Compound steroidal preparations",
+   "Drugs used in Ano-rectal region"
+  ],
+  "category": "prescription",
+  "base_uom": "Tube",
+  "unit_price": 85,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "15 gm tube"
+ },
+ {
+  "medex_id": 3034,
+  "brand": "Rectocare",
+  "strength": "0.4%",
+  "dosage_form": "Ointment",
+  "generic": "Nitroglycerin",
+  "manufacturer": "Square Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Drugs used in Ano-rectal region"
+  ],
+  "category": "prescription",
+  "base_uom": "Tube",
+  "unit_price": 65.45,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "15 gm tube"
+ },
+ {
+  "medex_id": 2425,
+  "brand": "Anorel",
+  "strength": "(5 mg+5 mg+10 mg+10 mg)/gm",
+  "dosage_form": "Ointment",
+  "generic": "Cinchocaine + Hydrocortisone + Neomycin + Esculin",
+  "manufacturer": "Popular Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Compound steroidal preparations",
+   "Drugs used in Ano-rectal region"
+  ],
+  "category": "prescription",
+  "base_uom": "Tube",
+  "unit_price": 80.3,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "15 gm tube"
+ },
+ {
+  "medex_id": 3032,
+  "brand": "Nitrovas",
+  "strength": "0.4%",
+  "dosage_form": "Ointment",
+  "generic": "Nitroglycerin",
+  "manufacturer": "Popular Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Drugs used in Ano-rectal region"
+  ],
+  "category": "prescription",
+  "base_uom": "Tube",
+  "unit_price": 130.5,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "30 gm tube"
+ },
+ {
+  "medex_id": 3899,
+  "brand": "Skinaderm",
+  "strength": "0.1%",
+  "dosage_form": "Ointment",
+  "generic": "Triamcinolone Acetonide",
+  "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+  "drug_classes": [
+   "Corticosteroid",
+   "Glucocorticoids",
+   "Triamcinolone & Combined preparations"
+  ],
+  "category": "prescription",
+  "base_uom": "Tube",
+  "unit_price": 20.06,
+  "strip_size": null,
+  "box_size": null,
+  "pack_label": "10 gm tube"
+ },
+ {
+  "medex_id": 1498,
+  "brand": "Visral",
+  "strength": "20 mg",
+  "dosage_form": "Suppository",
+  "generic": "Tiemonium Methylsulfate",
+  "manufacturer": "Opsonin Pharma Ltd.",
+  "drug_classes": [
+   "Anticholinergics"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 8,
+  "strip_size": 5,
+  "box_size": 10
+ },
+ {
+  "medex_id": 2359,
+  "brand": "Salazine",
+  "strength": "500 mg",
+  "dosage_form": "Suppository",
+  "generic": "Sulfasalazine",
+  "manufacturer": "Opsonin Pharma Ltd.",
+  "drug_classes": [
+   "Drugs for Irritable Bowel Syndrome",
+   "Drugs used for Rheumatoid Arthritis",
+   "Ulcerative Colitis"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 10,
+  "strip_size": 5,
+  "box_size": 10
+ },
+ {
+  "medex_id": 4223,
+  "brand": "Easium",
+  "strength": "10 mg",
+  "dosage_form": "Suppository",
+  "generic": "Diazepam",
+  "manufacturer": "Opsonin Pharma Ltd.",
+  "drug_classes": [
+   "Benzodiazepine sedatives",
+   "Centrally acting Skeletal Muscle Relaxants",
+   "Primary anti-epileptic drugs"
+  ],
+  "category": "controlled",
+  "base_uom": "Pcs",
+  "unit_price": 3.01,
+  "strip_size": 5,
+  "box_size": 10
+ },
+ {
+  "medex_id": 4719,
+  "brand": "Anset",
+  "strength": "16 mg",
+  "dosage_form": "Suppository",
+  "generic": "Ondansetron",
+  "manufacturer": "Opsonin Pharma Ltd.",
+  "drug_classes": [
+   "Anti-emetic drugs"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 15,
+  "strip_size": 5,
+  "box_size": 10
+ },
+ {
+  "medex_id": 564,
+  "brand": "Glysup",
+  "strength": "1.15 gm",
+  "dosage_form": "Suppository",
+  "generic": "Glycerin",
+  "manufacturer": "Square Pharmaceuticals PLC.",
+  "drug_classes": [
+   "Osmotic purgatives"
+  ],
+  "category": "prescription",
+  "base_uom": "Pcs",
+  "unit_price": 3.01,
+  "strip_size": 5,
+  "box_size": 30
+ }
+]

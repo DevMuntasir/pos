@@ -1,0 +1,8 @@
+# Generated bench files use Linux storage for Windows performance.
+services:
+  frappe:
+    volumes:
+      - bench-data:/workspace/trial/frappe-bench
+
+volumes:
+  bench-data:

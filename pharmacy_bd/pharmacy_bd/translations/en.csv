@@ -1,0 +1,120 @@
+"<div class=""well"">
+    Edit list of Series in the box. Rules:
+    <ul>
+        <li>Each Series Prefix on a new line.</li>
+        <li>Allowed special characters are ""/"" and ""-""</li>
+        <li>
+            Optionally, set the number of digits in the series using dot (.)
+            followed by hashes (#). For example, "".####"" means that the series
+            will have four digits. Default is five digits.
+        </li>
+        <li>
+            You can also use variables in the series name by putting them
+            between (.) dots
+            <br>
+            Supported Variables:
+            <ul>
+                <li><code>.YYYY.</code> - Year in 4 digits</li>
+                <li><code>.YY.</code> - Year in 2 digits</li>
+                <li><code>.MM.</code> - Month</li>
+                <li><code>.DD.</code> - Day of month</li>
+                <li><code>.WW.</code> - Week of the year</li>
+                <li>
+                    <code>.{fieldname}.</code> - fieldname on the document e.g.
+                    <code>branch</code>
+                </li>
+                <li><code>.FY.</code> - Fiscal Year (requires ERPNext to be installed)</li>
+                <li><code>.ABBR.</code> - Company Abbreviation (requires ERPNext to be installed)</li>
+            </ul>
+        </li>
+    </ul>
+    Examples:
+    <ul>
+        <li>INV-</li>
+        <li>INV-10-</li>
+        <li>INVK-</li>
+        <li>INV-.YYYY.-.{branch}.-.MM.-.####</li>
+    </ul>
+</div>
+<br>
+","<div class=""well"">
+    Edit list of Series in the box. Rules:
+    <ul>
+        <li>Each Series Prefix on a new line.</li>
+        <li>Allowed special characters are ""/"" and ""-""</li>
+        <li>
+            Optionally, set the number of digits in the series using dot (.)
+            followed by hashes (#). For example, "".####"" means that the series
+            will have four digits. Default is five digits.
+        </li>
+        <li>
+            You can also use variables in the series name by putting them
+            between (.) dots
+            <br>
+            Supported Variables:
+            <ul>
+                <li><code>.YYYY.</code> - Year in 4 digits</li>
+                <li><code>.YY.</code> - Year in 2 digits</li>
+                <li><code>.MM.</code> - Month</li>
+                <li><code>.DD.</code> - Day of month</li>
+                <li><code>.WW.</code> - Week of the year</li>
+                <li>
+                    <code>.{fieldname}.</code> - fieldname on the document e.g.
+                    <code>branch</code>
+                </li>
+                <li><code>.FY.</code> - Fiscal Year (requires Prescriptoo to be installed)</li>
+                <li><code>.ABBR.</code> - Company Abbreviation (requires Prescriptoo to be installed)</li>
+            </ul>
+        </li>
+    </ul>
+    Examples:
+    <ul>
+        <li>INV-</li>
+        <li>INV-10-</li>
+        <li>INVK-</li>
+        <li>INV-.YYYY.-.{branch}.-.MM.-.####</li>
+    </ul>
+</div>
+<br>
+"
+"A Frappe Framework instance can function as an OAuth Client, Resource, or Authorization server. This DocType contains settings related to all three.","A Prescriptoo instance can function as an OAuth Client, Resource, or Authorization server. This DocType contains settings related to all three."
+Add Frappe as an app,Add Prescriptoo as an app
+Click Configure new app and search for Frappe,Click Configure new app and search for Prescriptoo
+Company Abbreviation (requires ERPNext to be installed),Company Abbreviation (requires Prescriptoo to be installed)
+ERPNext,Prescriptoo
+ERPNext Settings,Prescriptoo Settings
+ERPNext User ID,Prescriptoo User ID
+ERPNext and Frappe HR dashboards have new versions built with Insights.,Prescriptoo and Frappe HR dashboards have new versions built with Insights.
+ERPNext will make a stock ledger entry for each transaction of this item. Keep unchecked for non-stock or service items.,Prescriptoo will make a stock ledger entry for each transaction of this item. Keep unchecked for non-stock or service items.
+"Enter static url parameters here (Eg. sender=ERPNext, username=ERPNext, password=1234 etc.)","Enter static url parameters here (Eg. sender=Prescriptoo, username=Prescriptoo, password=1234 etc.)"
+Fiscal Year (requires ERPNext to be installed),Fiscal Year (requires Prescriptoo to be installed)
+Frappe,Prescriptoo
+Frappe App (for export),Prescriptoo App (for export)
+Frappe App must be set to export the Studio App.,Prescriptoo App must be set to export the Studio App.
+Frappe CRM data synchronization is not enabled on ERPNext. Contact System Manager of ERPNext.,Frappe CRM data synchronization is not enabled on Prescriptoo. Contact System Manager of Prescriptoo.
+Frappe Framework Version,Prescriptoo Version
+"Frappe no longer uses Gravatar because it can disclose hashed email addresses to a third-party service. To fully stop this behavior, existing Gravatar image URLs must be deleted.","Prescriptoo no longer uses Gravatar because it can disclose hashed email addresses to a third-party service. To fully stop this behavior, existing Gravatar image URLs must be deleted."
+Frappe page builder using components,Prescriptoo page builder using components
+Frappe wasn't allowed to read and send your email. Sign in again and allow access to your mail.,Prescriptoo wasn't allowed to read and send your email. Sign in again and allow access to your mail.
+Get to know ERPNext,Get to know Prescriptoo
+"If enabled, Frappe exports the form to the module folder.","If enabled, Prescriptoo exports the form to the module folder."
+"If this option is configured 'Yes', ERPNext will prevent you from creating a Purchase Invoice or Receipt without creating a Purchase Order first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Order' checkbox in the Supplier master.","If this option is configured 'Yes', Prescriptoo will prevent you from creating a Purchase Invoice or Receipt without creating a Purchase Order first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Order' checkbox in the Supplier master."
+"If this option is configured 'Yes', ERPNext will prevent you from creating a Purchase Invoice without creating a Purchase Receipt first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Receipt' checkbox in the Supplier master.","If this option is configured 'Yes', Prescriptoo will prevent you from creating a Purchase Invoice without creating a Purchase Receipt first. This configuration can be overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation Without Purchase Receipt' checkbox in the Supplier master."
+"If you are maintaining stock of this Item in your Inventory, ERPNext will make a stock ledger entry for each transaction of this item.","If you are maintaining stock of this Item in your Inventory, Prescriptoo will make a stock ledger entry for each transaction of this item."
+"One layer of one app's dock. Three of them share this table, told apart by `app`, `user` and `standard`: the app's own dock, which an app ships as an exported document and a developer authors; the site's arrangement of it, curated by a Workspace Manager and applying to everyone; and one person's own, applied last and winning. A dock belongs to an app, so arranging ERPNext's rail does not touch frappe's -- and a layer is addressed by app plus user rather than by user alone. Same shape at all three, because the rows are identical and the parent is what says whose they are; see `Custom Sidebar`, which layers a sidebar the same way in a table of its own.","One layer of one app's dock. Three of them share this table, told apart by `app`, `user` and `standard`: the app's own dock, which an app ships as an exported document and a developer authors; the site's arrangement of it, curated by a Workspace Manager and applying to everyone; and one person's own, applied last and winning. A dock belongs to an app, so arranging Prescriptoo's rail does not touch frappe's -- and a layer is addressed by app plus user rather than by user alone. Same shape at all three, because the rows are identical and the parent is what says whose they are; see `Custom Sidebar`, which layers a sidebar the same way in a table of its own."
+"Please allow Frappe to access Gmail for our team (one-time, about 2 minutes):","Please allow Prescriptoo to access Gmail for our team (one-time, about 2 minutes):"
+"SMS Settings.allowed_roles not found. Update the Frappe Framework app to a version that includes this field, then re-run bench migrate.","SMS Settings.allowed_roles not found. Update the Prescriptoo app to a version that includes this field, then re-run bench migrate."
+"STEP, STL or GLB file of a material added in ERPNext, used to place it in the 3D model.","STEP, STL or GLB file of a material added in Prescriptoo, used to place it in the 3D model."
+"Something you bought before using ERPNext, with what you paid, where it is, and how much has already depreciated. See [Asset](https://docs.frappe.io/erpnext/user/manual/en/asset).","Something you bought before using Prescriptoo, with what you paid, where it is, and how much has already depreciated. See [Asset](https://docs.frappe.io/erpnext/user/manual/en/asset)."
+The 3D viewer files are missing. Run yarn install for ERPNext.,The 3D viewer files are missing. Run yarn install for Prescriptoo.
+The ERPNext and Frappe HR dashboards will open their Insights version for all users on this site. You can switch back anytime in System Settings → Dashboards.,The Prescriptoo and Frappe HR dashboards will open their Insights version for all users on this site. You can switch back anytime in System Settings → Dashboards.
+The folder of the app in the studio folder of its Frappe app,The folder of the app in the studio folder of its Prescriptoo app
+This action will unlink this account from any external service integrating ERPNext with your bank accounts. It cannot be undone. Are you certain ?,This action will unlink this account from any external service integrating Prescriptoo with your bank accounts. It cannot be undone. Are you certain ?
+User not allowed to synchronize data from Frappe CRM on ERPNext. Contact System Manager of ERPNext.,User not allowed to synchronize data from Frappe CRM on Prescriptoo. Contact System Manager of Prescriptoo.
+"WARNING: Exotel app has been separated from ERPNext, please install the app to continue using Exotel integration.","WARNING: Exotel app has been separated from Prescriptoo, please install the app to continue using Exotel integration."
+Your Google Workspace admin hasn't allowed Frappe yet.,Your Google Workspace admin hasn't allowed Prescriptoo yet.
+Your Google Workspace admin must allow Frappe first,Your Google Workspace admin must allow Prescriptoo first
+Your Microsoft 365 admin must approve Frappe first.,Your Microsoft 365 admin must approve Prescriptoo first.
+Your admin must approve Frappe first.,Your admin must approve Prescriptoo first.
+[Important] [ERPNext] Auto Reorder Errors,[Important] [Prescriptoo] Auto Reorder Errors
+"frappectl is a command-line client for Frappe sites, built for people and AI agents.","frappectl is a command-line client for Prescriptoo sites, built for people and AI agents."

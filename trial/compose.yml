@@ -1,0 +1,54 @@
+# Local trial: ERPNext v16 + POS Awesome + pharmacy_bd (development bench).
+# Not for production. Passwords here are local test values only.
+name: pharmacy-erp-trial
+
+services:
+  mariadb:
+    image: docker.io/mariadb:11.8
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+      - --skip-character-set-client-handshake
+      - --innodb-snapshot-isolation=OFF
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:-trial-root}
+      MARIADB_AUTO_UPGRADE: 1
+    volumes:
+      - mariadb-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      retries: 20
+
+  redis-cache:
+    image: docker.io/redis:alpine
+
+  redis-queue:
+    image: docker.io/redis:alpine
+
+  frappe:
+    image: docker.io/frappe/bench:latest
+    command: sleep infinity
+    # Docker's embedded DNS dropped lookups during yarn installs; use public resolvers directly.
+    dns: [1.1.1.1, 1.0.0.1, 9.9.9.9]
+    # socket.io checks sessions by calling the web server by site name; *.localhost does not
+    # resolve inside the container, so map each site to the container's own loopback.
+    # Add a line here for every new site.
+    extra_hosts:
+      - "central.localhost:127.0.0.1"
+      - "pharmacy-a.localhost:127.0.0.1"
+      - "pharmacy-b.localhost:127.0.0.1"
+    environment:
+      - SHELL=/bin/bash
+    volumes:
+      - ..:/workspace
+    working_dir: /workspace/trial
+    ports:
+      - "127.0.0.1:8000:8000"   # web (all sites, chosen by Host header)
+      - "127.0.0.1:9000:9000"   # socket.io
+    depends_on:
+      mariadb:
+        condition: service_healthy
+
+volumes:
+  mariadb-data:
